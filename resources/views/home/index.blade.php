@@ -2,11 +2,11 @@
 <html lang="en">
 
     @include('elements.head')
-
+	
 <body>
 	
-<!-- preloader start-->
-@include('elements.preloader')
+{{-- <!-- preloader start-->
+@include('elements.preloader') --}}
 <!-- preloader end  -->
 
 <!-- header-section start -->
@@ -18,7 +18,7 @@
 					<div class="top-bar-content text-center">
 						<div class="text-wrap">
 							<img src="{{ asset('assets/img/icons/calendar-time.svg') }}" alt="icon"/>
-							<span>Join Our Event (28 Nov, 2026) New Market, California.</span>
+							<span>Join Our Event (28 Nov, 2026) Demak, Jawa.</span>
 						</div>
 						<a href="{{ route('donations') }}" class="e-primary-btn is-hover-white top-btn">
 							Donate Now
@@ -32,27 +32,19 @@
 		<div class="header-left">
 			<div class="logo-wrap-2">
 				<a href="{{ route('index') }}">
-					<img src="{{ asset('assets/img/logo/logo-white.svg') }}" alt="logo"/>
+					<img src="{{ asset('assets/img/template/logo-vector.svg') }}" alt="logo"/>
 				</a>
 			</div>
 		</div>
 		<div class="w-100 d-none d-xl-block">
 			<div class="header-middle">
 				<nav class="main-menu-2 d-none d-xl-block">
-					<ul>
-						<li class="has-dropdown">
-							<a href="#">Home</a>
-							<ul class="sub-menu">
-								<li><a href="{{ route('index') }}">Home 01</a></li>
-								<li><a href="{{ route(('index2')) }}">Home 02</a></li>
-								<li><a href="{{ route(('index3')) }}">Home 03</a></li>
-								<li><a href="{{ route(('index4')) }}">Home 04</a></li>
-								<li><a href="{{ route(('index5')) }}">Home 05</a></li>
-							</ul>
-						</li>
+					<ul style="display: flex; flex-wrap: wrap; gap: 24px;">
+						<li><a href="{{ route('index') }}">Home</a></li>
 						<li><a href="{{ route('about') }}">Who we are?</a></li>
 						<li><a href="{{ route('services') }}">Services</a></li>
-						<li class="has-dropdown">
+						{{-- Hide Pages & Blog --}}
+						{{-- <li class="has-dropdown">
 							<a href="#">Pages</a>
 							<ul class="sub-menu">
 								<li><a href="{{ route(('servicesDetails')) }}">Services Details</a></li>
@@ -74,7 +66,7 @@
 								<li><a href="{{ route(('blogStandard')) }}">Blog Standard</a></li>
 								<li><a href="{{ route(('blogDetails')) }}">Blog Details</a></li>
 							</ul>
-						</li>
+						</li> --}}
 						<li><a href="{{ route('contact') }}">Contact Us</a></li>
 					</ul>
 				</nav>
@@ -85,7 +77,7 @@
 						</div>
 						<div class="header-info-content">
 							<span>Contact Us!</span>
-							<p><a href="tel:+1629555-0129">+1 (629) 555-0129</a></p>
+							<p><a href="tel:+6288888888888">+628 888 888 8888</a></p>
 						</div>
 					</div>
 					<div class="header-btn-wrap d-none d-xl-flex">
@@ -103,11 +95,11 @@
 			</div>
 		</div>
 		<div class="header-right">
-			<div class="header-bar-3 d-none d-xl-flex" data-toggle="sidebar">
+			{{-- <div class="header-bar-3 d-none d-xl-flex" data-toggle="sidebar">
 				<div class="bar bar-1"></div>
 				<div class="bar bar-2"></div>
 				<div class="bar bar-3"></div>
-			</div>
+			</div> --}}
 			<div class="header-bar-3 d-xl-none" data-toggle="menubar">
 				<div class="bar bar-1"></div>
 				<div class="bar bar-2"></div>
@@ -132,23 +124,26 @@
 		<div class="swiper">
 			<div class="swiper-wrapper">
 				<div class="swiper-slide">
-					<div class="hero-side" style="background-image: url(assets/img/bg/hero-bg-1.webp)">
+					<div class="hero-side" style="background-image: url('assets/img/template/hero-1.png')">
 						<div class="container">
 							<div class="row">
 								<div class="col-xl-12">
 									<div class="hero-content-1">
 										<div class="subtitle" data-animation="animate__fadeInUp" data-delay="0.3s">
 											<img src="{{ asset('assets/img/icons/icon-1.svg') }}" alt="icon-1"/>
-											<span>Let's Go Save Environment</span>
+											<span>Let's Build Coastal Resilience</span>
 										</div>
 										<div class="title" data-animation="animate__fadeInUp" data-delay="0.4s">
 											<h1>
-												Shape This World to <span>Heart's Concept</span>
+												Turning Climate Commitments <span>into Coastal Impact</span>
 											</h1>
+											{{-- <h1>
+												Nature-Based Solutions for Coastal Resilience <span>and Empowered Communities</span>
+											</h1> --}}
 										</div>
 										<div class="text" data-animation="animate__fadeInUp" data-delay="0.5s">
 											<p>
-												We plant the seeds of change and nurture nature through community-driven conservation projects and sustainable initiatives.
+												We turn climate commitments into practical, evidence-based action across Indonesia's coastal ecosystems.
 											</p>
 										</div>
 										<div class="join-us" data-animation="animate__fadeInUp" data-delay="0.6s">
@@ -156,13 +151,13 @@
 												Join Us Today
 												<span class="icon-wrap"><span class="icon"><i class="fa-regular fa-arrow-right"></i><i class="fa-regular fa-arrow-right"></i></span></span>
 											</a>
-											<div class="author-wrap">
+											{{-- <div class="author-wrap">
 												<img src="{{ asset('assets/img/authors/author-1.webp') }}" alt="authors"/>
 												<div class="author-info">
 													<h5>122.6k+</h5>
 													<p>Team Members</p>
 												</div>
-											</div>
+											</div> --}}
 										</div>
 									</div>
 								</div>
@@ -177,7 +172,7 @@
 					</div>
 				</div>
 				<div class="swiper-slide">
-					<div class="hero-side" style="background-image: url(assets/img/bg/hero-bg-6.webp)">
+					<div class="hero-side" style="background-image: url(assets/img/template/hero-3.png)">
 						<div class="container">
 							<div class="row">
 								<div class="col-xl-12">
@@ -194,7 +189,7 @@
 										</div>
 										<div class="text" data-animation="animate__fadeInUp" data-delay="0.5s">
 											<p>
-												A seed is planted with care and stewardship; over time it grows into a tree that supports biodiversity and communities.
+												Nature-based, science-backed, and community-driven — resilience for Indonesia's coastlines.
 											</p>
 										</div>
 										<div class="join-us" data-animation="animate__fadeInUp" data-delay="0.6s">
@@ -202,13 +197,13 @@
 												Become One Today
 												<span class="icon-wrap"><span class="icon"><i class="fa-regular fa-arrow-right"></i><i class="fa-regular fa-arrow-right"></i></span></span>
 											</a>
-											<div class="author-wrap">
+											{{-- <div class="author-wrap">
 												<img src="{{ asset('assets/img/authors/author-1.webp') }}" alt="authors"/>
 												<div class="author-info">
 													<h5>122.6k+</h5>
 													<p>Earth Helpers</p>
 												</div>
-											</div>
+											</div> --}}
 										</div>
 									</div>
 								</div>
@@ -222,7 +217,7 @@
 						</div>
 					</div>
 				</div>
-				<div class="swiper-slide">
+				{{-- <div class="swiper-slide">
 					<div class="hero-side" style="background-image: url(assets/img/bg/hero-bg-1.webp)">
 						<div class="container">
 							<div class="row">
@@ -315,7 +310,7 @@
 							<img src="{{ asset('assets/img/shapes/shape-2.webp') }}" alt="s-shape-1"/>
 						</div>
 					</div>
-				</div>
+				</div> --}}
 			</div>
 		</div>
 		<div class="hero-slider-pagination-1"></div>
@@ -345,24 +340,24 @@
 			<div class="row align-items-center">
 				<div class="col-xl-6">
 					<div class="shape-wrapped-thumb-1" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200">
-						<img src="{{ asset('assets/img/thumbs/thumb-39.webp') }}" alt="thumb"/>
-						<div class="experience-shape-2">
+						<img src="{{ asset('assets/img/template/about1.png') }}" alt="thumb"/>
+						{{-- <div class="experience-shape-2">
 							<h3>
 								<span class="purecounter" data-purecounter-duration="2" data-purecounter-end="29">0</span>+
 							</h3>
 							<p>Years of experience</p>
-						</div>
-						<div class="award-shape" style="background-image: url(assets/img/shapes/shape-18.webp)">
+						</div> --}}
+						{{-- <div class="award-shape" style="background-image: url(assets/img/shapes/shape-18.webp)">
 							<img src="{{ asset('assets/img/icons/icon-6.svg') }}" alt="icon"/>
 							<p>2026-We are the best award winner</p>
-						</div>
+						</div> --}}
 						<div class="box-shape">
 							<img src="{{ asset('assets/img/shapes/shape-14.webp') }}" alt="box-shape"/>
 						</div>
 						<div class="positioned-shape">
 							<div class="shape-wrapped-thumb-2">
 								<div class="video-thumb">
-									<img src="{{ asset('assets/img/thumbs/thumb-40.webp') }}" alt="thumb"/>
+									<img src="{{ asset('assets/img/template/about2.png') }}" alt="thumb"/>
 									<a href="https://www.youtube.com/watch?v=fLeJJPxua3E&amp;ab_channel=Motiversity" data-fancybox="" class="video-play-btn">
 										<i class="fa-solid fa-play"></i>
 									</a>
@@ -374,7 +369,7 @@
 						</div>
 					</div>
 				</div>
-				<div class="col-xl-6">
+				<div class="col-xl-6" id="about">
 					<div class="about-us-content px-xxl-5 px-3" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="400">
 						<div class="common-subtitle">
 							<img src="{{ asset('assets/img/icons/icon-2.svg') }}" alt="icon-2"/>
@@ -405,51 +400,44 @@
 								<div class="tab-pane fade show active" id="c-tab-1-pane" role="tabpanel" aria-labelledby="c-tab-1" tabindex="0">
 									<div class="text">
 										<p>
-											We collaborate with communities to restore habitats, protect biodiversity, and promote sustainable practices for a healthier planet.
+											COASTERRA is an Indonesia-based coastal climate venture connecting scientific assessment, community engagement, 
+											and corporate ESG implementation into measurable coastal resilience initiatives. 
+											We help organizations transform climate commitments into practical, evidence-based action across Indonesia's coastal ecosystems.
 										</p>
-									</div>
-									<div class="benefits">
-										<ul>
-											<li>
-												Protect ecosystems and support biodiversity
-											</li>
-											<li>
-												Research, education, and community engagement on ecological relationships
-											</li>
-											<li>Enable community-led conservation initiatives</li>
-										</ul>
 									</div>
 								</div>
 								<div class="tab-pane fade" id="c-tab-2-pane" role="tabpanel" aria-labelledby="c-tab-2" tabindex="0">
-									<div class="text">
-										<p>
-											Our programs combine scientific research, hands-on conservation, and long-term stewardship to make a measurable environmental impact.
-										</p>
-									</div>
 									<div class="benefits">
 										<ul>
 											<li>
-												Nature ecologically, acceptable, organisms environment
+												Assess coastal risks using evidence-based methods
 											</li>
 											<li>
-												Ecology is the study of the relationship between living
+												Design integrated restoration and resilience solutions
 											</li>
-											<li>Focus on your important tasks and orders</li>
+											<li>
+												Implement CSR and ESG initiatives with local communities and partners
+											</li>
+											<li>
+												Measure and communicate environmental and social impact transparently
+											</li>
+											<li>
+												Empower green talent and coastal communities through capacity building
+											</li>
 										</ul>
 									</div>
 								</div>
 								<div class="tab-pane fade" id="c-tab-3-pane" role="tabpanel" aria-labelledby="c-tab-3" tabindex="0">
 									<div class="text">
-										<p>
-											The implant fixture is first placed, so that it ilikely to then a dental
-											prosthetic is added then dental prosthetic.
+										<p> To become Indonesia’s trusted coastal climate solutions partner 
+											for resilient ecosystems and empoweredcoastal communities.
 										</p>
 									</div>
 								</div>
 							</div>
 						</div>
 						<div class="annual-donation-wrap">
-							<a href="{{ route('about') }}" class="e-primary-btn has-icon">
+							<a href="#about" class="e-primary-btn has-icon">
 								Explore More
 								<span class="icon-wrap"><span class="icon"><i class="fa-regular fa-arrow-right"></i><i class="fa-regular fa-arrow-right"></i></span></span>
 							</a>
@@ -488,23 +476,23 @@
 				<div class="achievement">
 					<i class="fa-light fa-lightbulb-exclamation-on"></i>
 					<h2>
-						<span class="purecounter" data-purecounter-duration="2" data-purecounter-end="565">0</span>+
+						<span class="purecounter" data-purecounter-duration="2" data-purecounter-end="10">0</span>+
 					</h2>
 					<p>Company Strategies</p>
 				</div>
 				<div class="achievement">
 					<i class="fa-light fa-thumbs-up"></i>
 					<h2>
-						<span class="purecounter" data-purecounter-duration="2" data-purecounter-end="36.2">0</span>k
+						<span class="purecounter" data-purecounter-duration="2" data-purecounter-end="3">0</span>+
 					</h2>
-					<p>Complete Projects</p>
+					<p>Company Services</p>
 				</div>
 				<div class="achievement">
 					<i class="fa-light fa-users-medical"></i>
 					<h2>
-						<span class="purecounter" data-purecounter-duration="2" data-purecounter-end="100">0</span>+
+						<span class="purecounter" data-purecounter-duration="2" data-purecounter-end="15">0</span>+
 					</h2>
-					<p>Experienced Members</p>
+					<p>Team Members</p>
 				</div>
 			</div>
 		</div>
@@ -512,8 +500,8 @@
 	<!-- company-achievements-section end -->
 
 	<!-- what-we-do-section start -->
-	<section class="what-we-do-section m-t-80 p-t-100 p-b-120 p-b-md-100 p-t-xs-80 p-b-xs-80" style="background-image: url(assets/img/bg/what-we-do-bg.webp)">
-		<div class="container">
+	<section class="what-we-do-section m-t-80 p-t-100 p-b-120 p-b-md-100 p-t-xs-80 p-b-xs-80" style="background-image: url(assets/img/template/dark-green2.png)">
+		<div class="container" id ="wedo">
 			<div class="section-top-2">
 				<div class="left">
 					<div class="common-subtitle" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200">
@@ -521,12 +509,13 @@
 						<span>What We Do</span>
 					</div>
 						<div class="common-title text-start" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="400">
-						<h2>We Offer a Range of Environmental Services to Help You</h2>
+						<h2>We Offer Services to Transform Climate Commitments</h2>
+
 					</div>
 				</div>
 				<div class="right" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="600">
 					<p>
-						Our initiatives are driven by science, community engagement, and sustainable practices.
+						Into practical, evidence-based action across Indonesia's coastal ecosystems.
 					</p>
 					<a href="{{ route('services') }}" class="service-btn e-primary-btn has-icon">
 						View All Service
@@ -540,20 +529,20 @@
 				<div class="col-xl-4 col-md-6 col-sm-12">
 					<div class="project-card">
 						<div class="thumb">
+							{{-- <a href="#wedo"> --}}
 							<a href="{{ route(('servicesDetails')) }}">
-								<img src="{{ asset('assets/img/thumbs/thumb-14.webp') }}" alt="thumb-14"/>
+								<img src="{{ asset('assets/img/template/service-1.png') }}" alt="thumb-14"/>
 							</a>
 							<div class="number">
-								<a href="{{ route(('servicesDetails')) }}">No - 01</a>
+								<a href="#wedo">01</a>
 							</div>
 							<div class="content">
-								<h5>Waste Management</h5>
+								<h5>Coastal Assessment</h5>
 								<p>
-									Energy consulting involves providing of advice and
-									guidance on energy
+									Science-Based risk mapping and data assessment
 								</p>
 								<div class="details-btn">
-									<a href="{{ route(('servicesDetails')) }}" class="e-primary-btn has-icon is-hover-white">
+									<a href="#wedo" class="e-primary-btn has-icon is-hover-white">
 										Read More
 										<span class="icon-wrap">
 											<span class="icon"><i class="fa-regular fa-arrow-right"></i><i class="fa-regular fa-arrow-right"></i></span>
@@ -567,20 +556,19 @@
 				<div class="col-xl-4 col-md-6 col-sm-12">
 					<div class="project-card">
 						<div class="thumb">
-							<a href="{{ route(('servicesDetails')) }}">
-								<img src="{{ asset('assets/img/thumbs/thumb-15.webp') }}" alt="thumb-15"/>
+							<a href="#wedo">
+								<img src="{{ asset('assets/img/template/service-2.png') }}" alt="thumb-15"/>
 							</a>
 							<div class="number">
-								<a href="{{ route(('servicesDetails')) }}">No - 02</a>
+								<a href="#wedo">02</a>
 							</div>
 							<div class="content">
-								<h5>Cleaning Ocean</h5>
+								<h5>CSR Project Management</h5>
 								<p>
-									Energy consulting involves providing of advice and
-									guidance on energy
+									End-to-end planning, execution, and partnership management
 								</p>
 								<div class="details-btn">
-									<a href="{{ route(('servicesDetails')) }}" class="e-primary-btn has-icon is-hover-white">
+									<a href="#wedo" class="e-primary-btn has-icon is-hover-white">
 										Read More
 										<span class="icon-wrap">
 											<span class="icon"><i class="fa-regular fa-arrow-right"></i><i class="fa-regular fa-arrow-right"></i></span>
@@ -594,20 +582,19 @@
 				<div class="col-xl-4 col-md-6 col-sm-12">
 					<div class="project-card">
 						<div class="thumb">
-							<a href="{{ route(('servicesDetails')) }}">
-								<img src="{{ asset('assets/img/thumbs/thumb-16.webp') }}" alt="thumb-16"/>
+							<a href="#wedo">
+								<img src="{{ asset('assets/img/template/service-3.png') }}" alt="thumb-16"/>
 							</a>
 							<div class="number">
-								<a href="{{ route(('servicesDetails')) }}">No - 03</a>
+								<a href="#wedo">03 (Soon)</a>
 							</div>
 							<div class="content">
-								<h5>Plastic Recycling</h5>
+								<h5>Climate Education</h5>
 								<p>
-									Energy consulting involves providing of advice and
-									guidance on energy
+									Capacity Building and awareness for communities, youth, and organizations
 								</p>
 								<div class="details-btn">
-									<a href="{{ route(('servicesDetails')) }}" class="e-primary-btn has-icon is-hover-white">
+									<a href="#wedo" class="e-primary-btn has-icon is-hover-white">
 										Read More
 										<span class="icon-wrap">
 											<span class="icon"><i class="fa-regular fa-arrow-right"></i><i class="fa-regular fa-arrow-right"></i></span>
@@ -630,19 +617,19 @@
 	<!-- what-we-do-section end -->
 
 	<!-- why-us-section start -->
-	<section class="why-us-section p-t-100 p-b-100 p-t-xs-80 p-b-xs-80" style="background-image: url(assets/img/bg/why-us-bg.webp)">
+	<section class="why-us-section p-t-100 p-b-100 p-t-xs-80 p-b-xs-80" style="background-image: url(assets/img/template/stay.png)" id="stay">
 		<div class="container">
 			<div class="row row-gap-5 align-items-center">
 				<div class="col-xl-6">
 					<div class="thumb px-xl-5 left" data-aos="fade-up" data-aos-delay="200" data-aos-duration="1000">
 						<div class="thumb-1">
-							<img alt="thumb-1" src="{{ asset('assets/img/thumbs/thumb-23.webp') }}">
+							<img alt="thumb-1" src="{{ asset('assets/img/template/stay1.png') }}">
 							<div class="s-shape-1"><img alt="shape-1" src="{{ asset('assets/img/shapes/shape-14.webp') }}"></div>
 						</div>
-						<div class="thumb-2"><img alt="thumb-2" src="{{ asset('assets/img/thumbs/thumb-22.webp') }}"></div>
+						<div class="thumb-2"><img alt="thumb-2" src="{{ asset('assets/img/template/stay2.png') }}"></div>
 						<div class="thumb-3">
 							<div class="shape-wrapped-thumb">
-								<img alt="thumb-3" src="{{ asset('assets/img/thumbs/thumb-21.webp') }}">
+								<img alt="thumb-3" src="{{ asset('assets/img/template/stay3.png') }}">
 								<div class="s-shape-1"><img alt="shape-1" src="{{ asset('assets/img/shapes/shape-13.webp') }}"></div>
 								<div class="s-shape-2"><img alt="shape-2" src="{{ asset('assets/img/shapes/shape-15.webp') }}"></div>
 							</div>
@@ -655,44 +642,48 @@
 							<img alt="icon-2" src="{{ asset('assets/img/icons/icon-2.svg') }}"> <span>Why Stay With Us?</span>
 						</div>
 						<div class="common-title text-start">
-							<h2>Some Reasons to Choose (Econest Organization)</h2>
+							<h2>Reasons to Choose Coasterra</h2>
 						</div>
 						<div class="text">
-							<p>The implant fixture is first placed, so that it ilikely to then a dental prosthetic is
-								added then dental prosthetic occaecat laborum.</p>
+							<p>We combine science, ecosystems, and community collaboration 
+								to build resilient coastlines and create measurable environmental and social impact</p>
 						</div>
-						<div class="services">
+						<div class="services" style="align-items: flex-start;">
 							<div class="service-left">
 								<div class="service">
 									<i class="fa-solid fa-check"></i>
-									<p>Specialized Company</p>
+									<p>Community Empowerment</p>
 								</div>
 								<div class="service">
 									<i class="fa-solid fa-check"></i>
-									<p>Licensed & Insured</p>
+									<p>Climate Solutions</p>
+								</div>
+								<div class="service">
+									<i class="fa-solid fa-check"></i>
+									<p>Ecosystem Restoration</p>
 								</div>
 							</div>
 							<div class="service-right">
 								<div class="service">
 									<i class="fa-solid fa-check"></i>
-									<p>Dependable Services</p>
+									<p>Data Science</p>
 								</div>
 								<div class="service">
 									<i class="fa-solid fa-check"></i>
-									<p>Day Scheduling</p>
+									<p>Governance Support</p>
 								</div>
 							</div>
 						</div>
 						<div class="annual-donation-wrap">
-							<a class="e-primary-btn has-icon" href="{{ route('project') }}">Explore All Post
+							<a class="e-primary-btn has-icon" href="#stay">Explore All Post
 								<span class="icon-wrap"><span class="icon"><i class="fa-regular fa-arrow-right"></i> <i class="fa-regular fa-arrow-right"></i></span></span></a>
-							<div class="annual-donation">
+							{{-- <div class="annual-donation">
 								<img alt="icon-4" src="{{ asset('assets/img/icons/icon-4.svg') }}">
 								<div class="annual-text">
 									<p>Annual Donation</p>
 									<h5>$2,000,00</h5>
 								</div>
-							</div>
+							</div> --}}
 						</div>
 					</div>
 				</div>
@@ -702,7 +693,7 @@
 	<!-- why-us-section end -->
 
 	<!-- our-camping start -->
-	<section class="our-camping-section overflow-x-clip p-t-100 p-b-100 p-t-xs-80 p-b-xs-80" style="background-image: url(assets/img/bg/our-camping-bg.webp)">
+	<section class="our-camping-section overflow-x-clip p-t-100 p-b-100 p-t-xs-80 p-b-xs-80" style="background-image: url(assets/img/template/dark-forest.png)">
 		<div class="container">
 			<div class="row m-b-50 m-b-xs-40">
 				<div class="col-xl-12">
@@ -711,7 +702,7 @@
 							<img alt="icon-2" src="{{ asset('assets/img/icons/icon-2.svg') }}"> <span>Our Camping</span>
 						</div>
 						<div class="common-title mb-0" data-aos="fade-up" data-aos-delay="400" data-aos-duration="1000">
-							<h2>Your Gift For a Greener Tomorrow</h2>
+							<h2>Turn Your Commitment into Coastal Impact</h2>
 						</div>
 					</div>
 				</div>
@@ -724,9 +715,9 @@
 								<div class="swiper-slide">
 									<div class="camping-card">
 										<div class="thumb">
-											<a href="{{ route(('campingDonation')) }}"><img alt="thumb-2" src="{{ asset('assets/img/thumbs/thumb-2.webp') }}"></a>
+											<a href="{{ route(('campingDonation')) }}"><img alt="thumb-2" src="{{ asset('assets/img/template/camping-energy.png') }}"></a>
 											<div class="category">
-												<a href="{{ route(('campingDonation')) }}">Animal</a>
+												<a href="{{ route(('campingDonation')) }}">Energy</a>
 											</div>
 										</div>
 										<div class="content">
@@ -772,7 +763,7 @@
 								<div class="swiper-slide">
 									<div class="camping-card">
 										<div class="thumb">
-											<a href="{{ route(('campingDonation')) }}"><img alt="thumb-2" src="{{ asset('assets/img/thumbs/thumb-3.webp') }}"></a>
+											<a href="{{ route(('campingDonation')) }}"><img alt="thumb-2" src="{{ asset('assets/img/template/camping-planting.png') }}"></a>
 											<div class="category">
 												<a href="{{ route(('campingDonation')) }}">Plantation</a>
 											</div>
@@ -800,11 +791,11 @@
 													<p>Donation Complete</p>
 													<p>64%</p>
 												</div>
-												<div aria-label="Basic example" aria-valuemax="100" aria-valuemin="0" aria-valuenow="64" class="progress" role="progressbar">
-													<div class="progress-bar" style="width: 64%"></div>
+												<div aria-label="Basic example" aria-valuemax="100" aria-valuemin="0" aria-valuenow="44" class="progress" role="progressbar">
+													<div class="progress-bar" style="width: 44%"></div>
 												</div>
 												<div class="fund">
-													<p>Raised: <span>$6,650</span></p>
+													<p>Raised: <span>$4,650</span></p>
 													<p>Goal: <span>$10,560</span></p>
 												</div>
 												<div class="d-bottom">
@@ -821,7 +812,7 @@
 								<div class="swiper-slide">
 									<div class="camping-card">
 										<div class="thumb">
-											<a href="{{ route(('campingDonation')) }}"><img alt="thumb-2" src="{{ asset('assets/img/thumbs/thumb-4.webp') }}"></a>
+											<a href="{{ route(('campingDonation')) }}"><img alt="thumb-2" src="{{ asset('assets/img/template/camping-habitat.png') }}"></a>
 											<div class="category">
 												<a href="{{ route(('campingDonation')) }}">Animal</a>
 											</div>
@@ -871,7 +862,7 @@
 								<div class="swiper-slide">
 									<div class="camping-card">
 										<div class="thumb">
-											<a href="{{ route(('campingDonation')) }}"><img alt="thumb-2" src="{{ asset('assets/img/thumbs/thumb-3.webp') }}"></a>
+											<a href="{{ route(('campingDonation')) }}"><img alt="thumb-2" src="{{ asset('assets/img/template/camping-other.png') }}"></a>
 											<div class="category">
 												<a href="{{ route(('campingDonation')) }}">Plantation</a>
 											</div>
@@ -884,7 +875,7 @@
 												<div class="title">
 													<h3>
 														<a href="{{ route(('campingDonation')) }}">
-															Reforestation and Tree Planting Campaign 2026
+															The Gap Between Climate Pledges and Coastal Reality
 														</a>
 													</h3>
 												</div>
@@ -946,17 +937,17 @@
 					<img alt="icon-2" src="{{ asset('assets/img/icons/icon-2.svg') }}"> <span>We Are Volunteer</span>
 				</div>
 				<div class="common-title mb-0" data-aos="fade-up" data-aos-delay="400" data-aos-duration="1000">
-					<h2>Together For The Planet</h2>
+					<h2>Together For The Nature</h2>
 				</div>
 			</div>
 			<div class="row row-gap-4 p-b-60" data-aos="fade-up" data-aos-delay="600" data-aos-duration="1000">
 				<div class="col-xl-3 col-lg-4 col-md-6">
 					<div class="volunteer-card">
 						<a href="{{ route(('volunteerDetails')) }}">
-							<div class="thumb"><img alt="thumb-17" src="{{ asset('assets/img/thumbs/thumb-17.webp') }}"></div>
+							<div class="thumb"><img alt="thumb-17" src="{{ asset('assets/img/template/Jose Prima.png') }}"></div>
 							<div class="author-info">
-								<h5>Joshua Sendu</h5>
-								<p>CEO-Founder</p>
+								<h5>Jose Prima</h5>
+								<p>Founder</p>
 							</div>
 						</a>
 						<div class="socials">
@@ -972,10 +963,10 @@
 				<div class="col-xl-3 col-lg-4 col-md-6">
 					<div class="volunteer-card">
 						<a href="{{ route(('volunteerDetails')) }}">
-							<div class="thumb"><img alt="thumb-18" src="{{ asset('assets/img/thumbs/thumb-18.webp') }}"></div>
+							<div class="thumb"><img alt="thumb-18" src="{{ asset('assets/img/template/Affit Zakaria.png') }}"></div>
 							<div class="author-info">
-								<h5>John Maxwell</h5>
-								<p>Team Leader</p>
+								<h5>Affit Zakaria</h5>
+								<p>Founder</p>
 							</div>
 						</a>
 						<div class="socials">
@@ -991,10 +982,10 @@
 				<div class="col-xl-3 col-lg-4 col-md-6">
 					<div class="volunteer-card">
 						<a href="{{ route(('volunteerDetails')) }}">
-							<div class="thumb"><img alt="thumb-19" src="{{ asset('assets/img/thumbs/thumb-19.webp') }}"></div>
+							<div class="thumb"><img alt="thumb-19" src="{{ asset('assets/img/template/Prima Yohana.png') }}"></div>
 							<div class="author-info">
-								<h5>Bm Ashik (Moni)</h5>
-								<p>Sr. Volunteer</p>
+								<h5>Prima Yohana</h5>
+								<p>Co-Founder</p>
 							</div>
 						</a>
 						<div class="socials">
@@ -1010,10 +1001,29 @@
 				<div class="col-xl-3 col-lg-4 col-md-6">
 					<div class="volunteer-card">
 						<a href="{{ route(('volunteerDetails')) }}">
-							<div class="thumb"><img alt="thumb-20" src="{{ asset('assets/img/thumbs/thumb-20.webp') }}"></div>
+							<div class="thumb"><img alt="thumb-20" src="{{ asset('assets/img/template/Khuruin Saidah.png') }}"></div>
 							<div class="author-info">
-								<h5>Denial Pasha</h5>
-								<p>Volunteer</p>
+								<h5>Khuruin Saidah</h5>
+								<p>Co-Founder</p>
+							</div>
+						</a>
+						<div class="socials">
+							<button class="share-button"><i class="fa-light fa-share-nodes"></i></button>
+							<div class="social-links">
+								<a href="https://facebook.com"><i class="fab fa-facebook-f"></i></a>
+								<a href="https://twitter.com"><i class="fab fa-x-twitter"></i></a>
+								<a href="https://www.instagram.com"><i class="fab fa-instagram"></i></a>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="col-xl-3 col-lg-4 col-md-6">
+					<div class="volunteer-card">
+						<a href="{{ route(('volunteerDetails')) }}">
+							<div class="thumb"><img alt="thumb-20" src="{{ asset('assets/img/template/Endah Kartika.png') }}"></div>
+							<div class="author-info">
+								<h5>Endah Kartika</h5>
+								<p>Co-Founder</p>
 							</div>
 						</a>
 						<div class="socials">
@@ -1043,7 +1053,7 @@
 	<!-- volunteer-section end -->
 
 	<!-- completed-project start -->
-	<section class="completed-project-section">
+	{{-- <section class="completed-project-section" id="project-session">
 		<div class="completed-project-top" style="background-image: url(assets/img/bg/completed-project-bg.webp)">
 			<div class="container">
 				<div class="row align-items-end m-b-60 m-b-xs-40">
@@ -1156,6 +1166,146 @@
 				</div>
 			</div>
 		</div>
+	</section> --}}
+	<!-- completed-project end -->
+	
+	<!-- completed-project start -->
+	<section class="completed-project-section" id="project-session">
+		<div class="completed-project-top" style="background-image: url(assets/img/template/dark-green2.png)">
+			<div class="container">
+				<div class="row align-items-end m-b-60 m-b-xs-40">
+					<div class="col-xl-6 col-lg-6 col-md-7">
+						<div class="common-subtitle style-color-2" data-aos="fade-up" data-aos-delay="200" data-aos-duration="1000">
+							<img alt="icon-1" src="{{ asset('assets/img/icons/icon-1.svg') }}"> <span>Project</span>
+						</div>
+						<div class="common-title style-color-light text-start m-b-0" data-aos="fade-up" data-aos-delay="400" data-aos-duration="1000">
+							<h2>Explore Our Project😍</h2>
+						</div>
+					</div>
+					<div class="col-xl-6 col-lg-6 col-md-5 text-md-end">
+						<a class="e-primary-btn is-hover-white has-icon" data-aos="fade-up" data-aos-delay="600" data-aos-duration="1000" href="#project-session">View
+							All Projects
+							<span class="icon-wrap"><span class="icon"><i class="fa-regular fa-arrow-right"></i> <i class="fa-regular fa-arrow-right"></i></span></span></a>
+					</div>
+				</div>
+			</div>
+			<div class="shape-8"><img alt="shape-8" src="{{ asset('assets/img/shapes/shape-8.webp') }}"></div>
+			<div class="shape-9"><img alt="shape-9" src="{{ asset('assets/img/shapes/shape-9.webp') }}"></div>
+		</div>
+		<div class="completed-project-bottom">
+			<div class="completed-project-slider-active" data-aos="fade-up" data-aos-delay="800" data-aos-duration="1000">
+				<div class="swiper">
+					<div class="swiper-wrapper">
+						<div class="swiper-slide">
+							<div class="project-card">
+								<div class="thumb">
+									<a href="#project-session"><img alt="thumb-11" src="{{ asset('assets/img/template/project_demak2.png') }}"></a>
+									<div class="number">
+										<a href="#project-session">On Going</a>
+									</div>
+									<div class="content">
+										<h5>Pivot Project</h5>
+										<p>Assess climate risks, implement nature-based interventions, engage local communities, 
+										and measure environmental and socioeconomic impacts
+										</p>
+										<div class="details-btn">
+											<a class="e-primary-btn is-hover-white has-icon" href="#project-session">View
+												All Projects
+												<span class="icon-wrap"><span class="icon"><i class="fa-regular fa-arrow-right"></i> <i class="fa-regular fa-arrow-right"></i></span></span></a>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+						<div class="swiper-slide">
+							<div class="project-card">
+								<div class="thumb">
+									<a href="#project-session"><img alt="thumb-11" src="{{ asset('assets/img/template/demak.png') }}"></a>
+									<div class="number">
+										<a href="#project-session">On Going</a>
+									</div>
+									<div class="content">
+										<h5>Pivot Project</h5>
+										<p>Assess climate risks, implement nature-based interventions, engage local communities, 
+										and measure environmental and socioeconomic impacts
+										</p>
+										<div class="details-btn">
+											<a class="e-primary-btn is-hover-white has-icon" href="#project-session">View
+												All Projects
+												<span class="icon-wrap"><span class="icon"><i class="fa-regular fa-arrow-right"></i> <i class="fa-regular fa-arrow-right"></i></span></span></a>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+						<div class="swiper-slide">
+							<div class="project-card">
+								<div class="thumb">
+									<a href="{{ route('project') }}"><img alt="thumb-11" src="{{ asset('assets/img/template/forest-cleaning2.png') }}"></a>
+									<div class="number">
+										<a href="{{ route('project') }}">Soon</a>
+									</div>
+									<div class="content">
+										<h5>Forest Cleaning</h5>
+										<p>Energy consulting involves providing of advice and guidance on energy</p>
+										<div class="details-btn">
+											<a class="e-primary-btn is-hover-white has-icon" href="{{ route('project') }}">View
+												All Projects
+												<span class="icon-wrap"><span class="icon"><i class="fa-regular fa-arrow-right"></i> <i class="fa-regular fa-arrow-right"></i></span></span></a>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+						<div class="swiper-slide">
+							<div class="project-card">
+								<div class="thumb">
+									<a href="{{ route('project') }}"><img alt="thumb-12" src="{{ asset('assets/img/template/waste-management.png') }}"></a>
+									<div class="number">
+										<a href="{{ route('project') }}">Soon</a>
+									</div>
+									<div class="content">
+										<h5>Waste Management</h5>
+										<p>Energy consulting involves providing of advice and guidance on energy</p>
+										<div class="details-btn">
+											<a class="e-primary-btn is-hover-white has-icon" href="{{ route('project') }}">View
+												All Projects
+												<span class="icon-wrap"><span class="icon"><i class="fa-regular fa-arrow-right"></i> <i class="fa-regular fa-arrow-right"></i></span></span></a>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+						<div class="swiper-slide">
+							<div class="project-card">
+								<div class="thumb">
+									<a href="{{ route('project') }}"><img alt="thumb-12" src="{{ asset('assets/img/template/cleaning-recycling.png') }}"></a>
+									<div class="number">
+										<a href="{{ route('project') }}">Soon</a>
+									</div>
+									<div class="content">
+										<h5>Cleaning & Recycling</h5>
+										<p>Energy consulting involves providing of advice and guidance on energy</p>
+										<div class="details-btn">
+											<a class="e-primary-btn is-hover-white has-icon" href="{{ route('project') }}">View
+												All Projects
+												<span class="icon-wrap"><span class="icon"><i class="fa-regular fa-arrow-right"></i> <i class="fa-regular fa-arrow-right"></i></span></span></a>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="container">
+					<div class="row">
+						<div class="col-xl-12">
+							<div class="completed-project-pagination"></div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
 	</section>
 	<!-- completed-project end -->
 
@@ -1192,7 +1342,7 @@
 									<div class="testimonial-card">
 										<div class="thumb">
 											<img alt="thumb-10" src="{{ asset('assets/img/thumbs/thumb-testi-1.svg') }}">
-											<a class="video-play-btn" data-fancybox="" href=" ">Play</a>
+											<a class="video-play-btn" data-fancybox="" href="https://www.youtube.com/watch?v=example">Play</a>
 										</div>
 										<div class="card-content">
 											<div class="rating">
@@ -1215,7 +1365,7 @@
 									<div class="testimonial-card">
 										<div class="thumb">
 											<img alt="thumb-10" src="{{ asset('assets/img/thumbs/thumb-testi-2.svg') }}">
-											<a class="video-play-btn" data-fancybox="" href=" ">Play</a>
+											<a class="video-play-btn" data-fancybox="" href="https://www.youtube.com/watch?v=example">Play</a>
 										</div>
 										<div class="card-content">
 											<div class="rating">
@@ -1238,7 +1388,7 @@
 									<div class="testimonial-card">
 										<div class="thumb">
 											<img alt="thumb-10" src="{{ asset('assets/img/thumbs/thumb-testi-3.svg') }}">
-											<a class="video-play-btn" data-fancybox="" href=" ">Play</a>
+											<a class="video-play-btn" data-fancybox="" href="https://www.youtube.com/watch?v=example">Play</a>
 										</div>
 										<div class="card-content">
 											<div class="rating">
@@ -1261,7 +1411,7 @@
 									<div class="testimonial-card">
 										<div class="thumb">
 											<img alt="thumb-10" src="{{ asset('assets/img/thumbs/thumb-testi-4.svg') }}">
-											<a class="video-play-btn" data-fancybox="" href=" ">Play</a>
+											<a class="video-play-btn" data-fancybox="" href="https://www.youtube.com/watch?v=example">Play</a>
 										</div>
 										<div class="card-content">
 											<div class="rating">
@@ -1672,9 +1822,11 @@
 					</h3>
 					<ul>
 						<li><a href=" ">Coastal Assessment</a></li>
-						<li><a href=" ">Climae Education Awareness</a></li>
-						<li><a href=" ">ESG & CSR Implementation</a></li>
-						<li><a href=" ">Blue Carbon Readiness</a></li>
+						<li><a href=" ">CSR Project Management</a></li>
+						<li><a href=" ">Climate Education</a></li>
+						<li><a href=" ">ESG Reporting</a></li>
+						<li><a href=" ">Carbon Readiness</a></li>
+						<li><a href=" ">Blue Carbon Enablement</a></li>
 					</ul>
 				</div>
 			</div>

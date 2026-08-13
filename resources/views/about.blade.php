@@ -9,27 +9,26 @@
 
 		<!-- why-us-section start -->
 		<section class="why-us-section-6 p-t-100 p-t-xs-80" style="
-            background-image: url(assets/img/bg/why-us-bg.webp),
-              url(assets/img/bg/who-we-are-bg.webp);">
+            background-image: url(assets/img/template/stay.png);">
 			<div class="container">
 				<div class="row align-items-center p-b-80">
 					<div class="col-xl-6">
 						<div class="thumb px-lg-5" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="600">
 							<div class="thumb-1">
-								<img src="{{ asset('assets/img/thumbs/thumb-24.webp') }}" alt="thumb-1"/>
+								<img src="{{ asset('assets/img/template/stay1.png') }}" alt="thumb-1"/>
 								<div class="s-shape">
 									<img src="{{ asset('assets/img/shapes/shape-14.webp') }}" alt="shape-1"/>
 								</div>
 							</div>
 							<div class="thumb-2">
-								<img src="{{ asset('assets/img/thumbs/thumb-25.webp') }}" alt="thumb-2"/>
+								<img src="{{ asset('assets/img/template/stay2.png') }}" alt="thumb-2"/>
 							</div>
 							<div class="thumb-3">
 								<div class="shape-wrapped-thumb">
-									<img src="{{ asset('assets/img/thumbs/thumb-26.webp') }}" alt="thumb-3"/>
+									<img src="{{ asset('assets/img/template/stay3.png') }}" alt="thumb-3"/>
 									<div class="experience-shape">
 										<h3>
-                                            <span class="purecounter" data-purecounter-duration="2" data-purecounter-end="29">0</span>+
+                                            <span class="purecounter" data-purecounter-duration="2" data-purecounter-end="2">0</span>+
 										</h3>
 										<p>Years of experience</p>
 									</div>
@@ -41,37 +40,36 @@
 						<div class="why-us-content" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200">
 							<div class="common-subtitle">
 								<img src="{{ asset('assets/img/icons/icon-2.svg') }}" alt="icon-2"/>
-								<span>Who We Are</span>
+								<span>Why Stay With Us</span>
 							</div>
 							<div class="common-title text-start">
-								<h2>Some Reasons to Choose (Econest Organization)</h2>
+								<h2>Reasons to Choose Coasterra</h2>
 							</div>
 							<div class="text">
 								<p>
-									The implant fixture is first placed, so that it ilikely to
-									then a dental prosthetic is added then dental prosthetic
-									occaecat laborum.
+									We combine science, ecosystems, and community collaboration to build resilient 
+									coastlines and create measurable environmental and social impact
 								</p>
 							</div>
 							<div class="services">
 								<div class="service-left">
 									<div class="service">
 										<i class="fa-solid fa-check"></i>
-										<p>Specialized Company</p>
+										<p>Community Empowerment</p>
 									</div>
 									<div class="service">
 										<i class="fa-solid fa-check"></i>
-										<p>Licensed & Insured</p>
+										<p>Climate Solutions</p>
 									</div>
 								</div>
 								<div class="service-right">
 									<div class="service">
 										<i class="fa-solid fa-check"></i>
-										<p>Dependable Services</p>
+										<p>Data Science</p>
 									</div>
 									<div class="service">
 										<i class="fa-solid fa-check"></i>
-										<p>Day Scheduling</p>
+										<p>Governance Support</p>
 									</div>
 								</div>
 							</div>
@@ -84,12 +82,18 @@
                                         </span>
 									</a>
 								</div>
-								<div class="annual-donation">
-									<img src="{{ asset('assets/img/icons/icon-4.svg') }}" alt="icon-4"/>
-									<div class="annual-text">
-										<p>Annual Donation</p>
-										<h5>$2,056,00</h5>
+								<div class="rating-wrap">
+									<div class="star-rating">
+										<img src="{{ asset('assets/img/logo/logo-8.svg') }}" alt="logo"/>
+										<div class="stars">
+											<i class="fa-solid fa-star-sharp"></i>
+											<i class="fa-solid fa-star-sharp"></i>
+											<i class="fa-solid fa-star-sharp"></i>
+											<i class="fa-solid fa-star-sharp"></i>
+											<i class="fa-solid fa-star-sharp"></i>
+										</div>
 									</div>
+									<p>Excellent 4.9 out of 5</p>
 								</div>
 							</div>
 						</div>
@@ -107,23 +111,23 @@
 					<div class="achievement achievement-2">
 						<i class="fa-light fa-lightbulb-exclamation-on"></i>
 						<h2>
-                            <span class="purecounter" data-purecounter-duration="2" data-purecounter-end="565">0</span>+
+                            <span class="purecounter" data-purecounter-duration="2" data-purecounter-end="10">0</span>+
 						</h2>
 						<p>Company Strategies</p>
 					</div>
 					<div class="achievement achievement-2">
 						<i class="fa-light fa-thumbs-up"></i>
 						<h2>
-                            <span class="purecounter" data-purecounter-duration="2" data-purecounter-end="36">0</span>k
+                            <span class="purecounter" data-purecounter-duration="2" data-purecounter-end="3">0</span>+
 						</h2>
-						<p>Complete Projects</p>
+						<p>Company Services</p>
 					</div>
 					<div class="achievement achievement-2">
 						<i class="fa-light fa-users-medical"></i>
 						<h2>
-                            <span class="purecounter" data-purecounter-duration="2" data-purecounter-end="100">0</span>+
+                            <span class="purecounter" data-purecounter-duration="2" data-purecounter-end="15">0</span>+
 						</h2>
-						<p>Experienced Members</p>
+						<p>Team Members</p>
 					</div>
 				</div>
 				<!-- company-achievements end -->
@@ -134,8 +138,8 @@
 
 	<!-- about-us-section-3 start -->
 	<section class="about-us-section-3" style="
-          background-image: url(assets/img/bg/why-us-bg.webp),
-            url(assets/img/bg/about-us-bg.webp);
+          background-image: url(assets/img/template/why-us-bg.webp),
+            url(assets/img/template/who-we-are-bg.webp);
         ">
 		<div class="container">
 			<div class="row align-items-center justify-content-center">
@@ -146,7 +150,7 @@
 							<span>Our History</span>
 						</div>
 						<div class="common-title text-start">
-							<h2>Awal Sebuah Perjalanan</h2>
+							<h2>The Begin of Our Journey</h2>
 						</div>
 						<div class="c-tabs-wrapper">
 							<ul class="nav nav-tabs" id="myTab" role="tablist">
@@ -159,42 +163,25 @@
 									<button class="nav-link" id="c-tab-2" data-bs-toggle="tab" data-bs-target="#c-tab-2-pane" type="button" role="tab" aria-controls="c-tab-2-pane" aria-selected="false">
 										2021
 									</button>
-								</li>
-								<li class="nav-item" role="presentation">
-									<button class="nav-link" id="c-tab-3" data-bs-toggle="tab" data-bs-target="#c-tab-3-pane" type="button" role="tab" aria-controls="c-tab-3-pane" aria-selected="false">
-										2022
-									</button>
-								</li>
-								<li class="nav-item" role="presentation">
-									<button class="nav-link" id="c-tab-4" data-bs-toggle="tab" data-bs-target="#c-tab-4-pane" type="button" role="tab" aria-controls="c-tab-4-pane" aria-selected="false">
-										2023
-									</button>
-								</li>
-								<li class="nav-item" role="presentation">
-									<button class="nav-link" id="c-tab-5" data-bs-toggle="tab" data-bs-target="#c-tab-5-pane" type="button" role="tab" aria-controls="c-tab-5-pane" aria-selected="false">
-										2024
-									</button>
 								</li> -->
 							</ul>
 							<div class="tab-content" id="myTabContent">
 								<div class="tab-pane fade show active" id="c-tab-1-pane" role="tabpanel" aria-labelledby="c-tab-1" tabindex="0">
 									<div class="tab-content">
 										<div class="year">
-											<h6>Tahun 2026</h6>
+											<h6>Year 2026</h6>
 										</div>
 										<div class="reward">
-											<h5>Coasterra Resmi Didirikan</h5>
+											<h5>Coasterra Is Officially Established</h5>
 										</div>
 										<div class="text">
 											<p>
-												Coasterra hadir pada tahun 2026 sebagai <i>coastal climate solutions venture</i>
-												yang menghubungkan sains, masyarakat, pemerintah, dan sektor industri untuk
-												menghadirkan solusi berbasis alam bagi kawasan pesisir Indonesia.
+												Coasterra was founded in 2026 as a coastal climate solutions venture, connecting science, communities, government, and industry to deliver nature-based solutions for Indonesia’s coastal regions.
 											</p>
 										</div>
 										<div class="annual-donation-wrap">
 											<a href="{{ route('project') }}" class="e-primary-btn has-icon">
-												Lihat Program Kami
+												Explore Our Programs
 												<span class="icon-wrap">
                                                     <span class="icon"><i class="fa-regular fa-arrow-right"></i><i class="fa-regular fa-arrow-right"></i></span>
                                                 </span>
@@ -202,109 +189,6 @@
 										</div>
 									</div>
 								</div>
-								<!-- <div class="tab-pane fade" id="c-tab-2-pane" role="tabpanel" aria-labelledby="c-tab-2" tabindex="0">
-									<div class="tab-content">
-										<div class="year">
-											<h6>Year 2021</h6>
-										</div>
-										<div class="reward">
-											<h5>Got First Reward From (NYC)</h5>
-										</div>
-										<div class="text">
-											<p>
-												Despite applying for three times and even hiring a
-												lawyer to assist with the process. Morgan was unable
-												to get authorization’ to fly to the USA for the
-												premiere of her film about a factory-farmed pig.
-											</p>
-										</div>
-										<div class="annual-donation-wrap">
-											<a href="{{ route('project') }}" class="e-primary-btn has-icon">
-												See Our Achievement
-												<span class="icon-wrap"><span class="icon"><i class="fa-regular fa-arrow-right"></i><i class="fa-regular fa-arrow-right"></i></span>
-                                                </span>
-											</a>
-										</div>
-									</div>
-								</div>
-								<div class="tab-pane fade" id="c-tab-3-pane" role="tabpanel" aria-labelledby="c-tab-3" tabindex="0">
-									<div class="tab-content">
-										<div class="year">
-											<h6>Year 2022</h6>
-										</div>
-										<div class="reward">
-											<h5>Got First Reward From (NYC)</h5>
-										</div>
-										<div class="text">
-											<p>
-												Despite applying for three times and even hiring a
-												lawyer to assist with the process. Morgan was unable
-												to get authorization’ to fly to the USA for the
-												premiere of her film about a factory-farmed pig.
-											</p>
-										</div>
-										<div class="annual-donation-wrap">
-											<a href="{{ route('project') }}" class="e-primary-btn has-icon">
-												See Our Achievement
-												<span class="icon-wrap">
-													<span class="icon"><i class="fa-regular fa-arrow-right"></i><i class="fa-regular fa-arrow-right"></i></span>
-                                                </span>
-											</a>
-										</div>
-									</div>
-								</div>
-								<div class="tab-pane fade" id="c-tab-4-pane" role="tabpanel" aria-labelledby="c-tab-4" tabindex="0">
-									<div class="tab-content">
-										<div class="year">
-											<h6>Year 2023</h6>
-										</div>
-										<div class="reward">
-											<h5>Got First Reward From (NYC)</h5>
-										</div>
-										<div class="text">
-											<p>
-												Despite applying for three times and even hiring a
-												lawyer to assist with the process. Morgan was unable
-												to get authorization’ to fly to the USA for the
-												premiere of her film about a factory-farmed pig.
-											</p>
-										</div>
-										<div class="annual-donation-wrap">
-											<a href="{{ route('project') }}" class="e-primary-btn has-icon">
-												See Our Achievement
-												<span class="icon-wrap">
-													<span class="icon"><i class="fa-regular fa-arrow-right"></i><i class="fa-regular fa-arrow-right"></i></span>
-                                                </span>
-											</a>
-										</div>
-									</div>
-								</div>
-								<div class="tab-pane fade" id="c-tab-5-pane" role="tabpanel" aria-labelledby="c-tab-5" tabindex="0">
-									<div class="tab-content">
-										<div class="year">
-											<h6>Year 2024</h6>
-										</div>
-										<div class="reward">
-											<h5>Got First Reward From (NYC)</h5>
-										</div>
-										<div class="text">
-											<p>
-												Despite applying for three times and even hiring a
-												lawyer to assist with the process. Morgan was unable
-												to get authorization’ to fly to the USA for the
-												premiere of her film about a factory-farmed pig.
-											</p>
-										</div>
-										<div class="annual-donation-wrap">
-											<a href="{{ route('project') }}" class="e-primary-btn has-icon">
-												See Our Achievement
-												<span class="icon-wrap">
-													<span class="icon"><i class="fa-regular fa-arrow-right"></i><i class="fa-regular fa-arrow-right"></i></span>
-                                                </span>
-											</a>
-										</div> -->
-									<!-- </div>
-								</div> -->
 							</div>
 						</div>
 					</div>
@@ -324,7 +208,7 @@
 						<span>We Are Volunteer</span>
 					</div>
 					<div class="common-title" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="400">
-						<h2>Together For The Planet</h2>
+						<h2>Together For The Nature</h2>
 					</div>
 				</div>
 				<div class="right">
@@ -351,28 +235,18 @@
 				<div class="col-xl-3 col-lg-4 col-md-6">
 					<div class="volunteer-card-4">
 						<a href="{{ route(('volunteerDetails')) }}">
-							<div class="thumb">
-								<img src="{{ asset('assets/img/thumbs/thumb-17.webp') }}" alt="thumb-17"/>
-							</div>
+							<div class="thumb"><img alt="thumb-17" src="{{ asset('assets/img/template/Jose Prima.png') }}"></div>
 							<div class="author-info">
-								<h5>Joshua Sendu</h5>
-								<p>CEO-Founder</p>
+								<h5>Jose Prima</h5>
+								<p>Founder</p>
 							</div>
 						</a>
 						<div class="socials">
-							<button class="share-button">
-								<i class="fa-light fa-share-nodes"></i>
-							</button>
+							<button class="share-button"><i class="fa-light fa-share-nodes"></i></button>
 							<div class="social-links">
-								<a href="https://facebook.com">
-									<i class="fab fa-facebook-f"></i>
-								</a>
-								<a href="https://twitter.com">
-									<i class="fab fa-x-twitter"></i>
-								</a>
-								<a href="https://www.instagram.com">
-									<i class="fab fa-instagram"></i>
-								</a>
+								<a href="https://facebook.com"><i class="fab fa-facebook-f"></i></a>
+								<a href="https://twitter.com"><i class="fab fa-x-twitter"></i></a>
+								<a href="https://www.instagram.com"><i class="fab fa-instagram"></i></a>
 							</div>
 						</div>
 					</div>
@@ -380,28 +254,18 @@
 				<div class="col-xl-3 col-lg-4 col-md-6">
 					<div class="volunteer-card-4">
 						<a href="{{ route(('volunteerDetails')) }}">
-							<div class="thumb">
-								<img src="{{ asset('assets/img/thumbs/thumb-18.webp') }}" alt="thumb-18"/>
-							</div>
+							<div class="thumb"><img alt="thumb-18" src="{{ asset('assets/img/template/Affit Zakaria.png') }}"></div>
 							<div class="author-info">
-								<h5>John Maxwell</h5>
-								<p>Team Leader</p>
+								<h5>Affit Zakaria</h5>
+								<p>Founder</p>
 							</div>
 						</a>
 						<div class="socials">
-							<button class="share-button">
-								<i class="fa-light fa-share-nodes"></i>
-							</button>
+							<button class="share-button"><i class="fa-light fa-share-nodes"></i></button>
 							<div class="social-links">
-								<a href="https://facebook.com">
-									<i class="fab fa-facebook-f"></i>
-								</a>
-								<a href="https://twitter.com">
-									<i class="fab fa-x-twitter"></i>
-								</a>
-								<a href="https://www.instagram.com">
-									<i class="fab fa-instagram"></i>
-								</a>
+								<a href="https://facebook.com"><i class="fab fa-facebook-f"></i></a>
+								<a href="https://twitter.com"><i class="fab fa-x-twitter"></i></a>
+								<a href="https://www.instagram.com"><i class="fab fa-instagram"></i></a>
 							</div>
 						</div>
 					</div>
@@ -409,28 +273,18 @@
 				<div class="col-xl-3 col-lg-4 col-md-6">
 					<div class="volunteer-card-4">
 						<a href="{{ route(('volunteerDetails')) }}">
-							<div class="thumb">
-								<img src="{{ asset('assets/img/thumbs/thumb-19.webp') }}" alt="thumb-19"/>
-							</div>
+							<div class="thumb"><img alt="thumb-19" src="{{ asset('assets/img/template/Prima Yohana.png') }}"></div>
 							<div class="author-info">
-								<h5>Bm Ashik (Moni)</h5>
-								<p>Sr. Volunteer</p>
+								<h5>Prima Yohana</h5>
+								<p>Co-Founder</p>
 							</div>
 						</a>
 						<div class="socials">
-							<button class="share-button">
-								<i class="fa-light fa-share-nodes"></i>
-							</button>
+							<button class="share-button"><i class="fa-light fa-share-nodes"></i></button>
 							<div class="social-links">
-								<a href="https://facebook.com">
-									<i class="fab fa-facebook-f"></i>
-								</a>
-								<a href="https://twitter.com">
-									<i class="fab fa-x-twitter"></i>
-								</a>
-								<a href="https://www.instagram.com">
-									<i class="fab fa-instagram"></i>
-								</a>
+								<a href="https://facebook.com"><i class="fab fa-facebook-f"></i></a>
+								<a href="https://twitter.com"><i class="fab fa-x-twitter"></i></a>
+								<a href="https://www.instagram.com"><i class="fab fa-instagram"></i></a>
 							</div>
 						</div>
 					</div>
@@ -438,28 +292,37 @@
 				<div class="col-xl-3 col-lg-4 col-md-6">
 					<div class="volunteer-card-4">
 						<a href="{{ route(('volunteerDetails')) }}">
-							<div class="thumb">
-								<img src="{{ asset('assets/img/thumbs/thumb-20.webp') }}" alt="thumb-20"/>
-							</div>
+							<div class="thumb"><img alt="thumb-20" src="{{ asset('assets/img/template/Khuruin Saidah.png') }}"></div>
 							<div class="author-info">
-								<h5>Denial Pasha</h5>
-								<p>Volunteer</p>
+								<h5>Khuruin Saidah</h5>
+								<p>Co-Founder</p>
 							</div>
 						</a>
 						<div class="socials">
-							<button class="share-button">
-								<i class="fa-light fa-share-nodes"></i>
-							</button>
+							<button class="share-button"><i class="fa-light fa-share-nodes"></i></button>
 							<div class="social-links">
-								<a href="https://facebook.com">
-									<i class="fab fa-facebook-f"></i>
-								</a>
-								<a href="https://twitter.com">
-									<i class="fab fa-x-twitter"></i>
-								</a>
-								<a href="https://www.instagram.com">
-									<i class="fab fa-instagram"></i>
-								</a>
+								<a href="https://facebook.com"><i class="fab fa-facebook-f"></i></a>
+								<a href="https://twitter.com"><i class="fab fa-x-twitter"></i></a>
+								<a href="https://www.instagram.com"><i class="fab fa-instagram"></i></a>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="col-xl-3 col-lg-4 col-md-6">
+					<div class="volunteer-card-4">
+						<a href="{{ route(('volunteerDetails')) }}">
+							<div class="thumb"><img alt="thumb-20" src="{{ asset('assets/img/template/Endah Kartika.png') }}"></div>
+							<div class="author-info">
+								<h5>Endah Kartika</h5>
+								<p>Co-Founder</p>
+							</div>
+						</a>
+						<div class="socials">
+							<button class="share-button"><i class="fa-light fa-share-nodes"></i></button>
+							<div class="social-links">
+								<a href="https://facebook.com"><i class="fab fa-facebook-f"></i></a>
+								<a href="https://twitter.com"><i class="fab fa-x-twitter"></i></a>
+								<a href="https://www.instagram.com"><i class="fab fa-instagram"></i></a>
 							</div>
 						</div>
 					</div>

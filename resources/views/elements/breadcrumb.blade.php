@@ -3,7 +3,7 @@
     <div class="container-fluid">
         <div class="row g-0">
             <div class="col-xl-6 col-lg-6">
-                <div class="breadcrumb-content" style="background-image: url(assets/img/bg/breadcrumb-bg.webp)">
+                <div class="breadcrumb-content" style="background-image: url(assets/img/template/service-head1.png)">
                     <div class="breadcrumb-nav" data-aos="fade-up" data-aos-duration="1000"
                         data-aos-delay="200">
                         <ul>
@@ -22,7 +22,7 @@
             </div>
             <div class="col-xl-6 col-lg-6 d-none d-lg-block">
                 <div class="breadcrumb-thumb">
-                    <img src="{{ asset('assets/img/thumbs/thumb-1.webp') }}" alt="thumb" />
+                    <img src="{{ asset('assets/img/template/service-head3.png') }}" alt="thumb" />
                 </div>
             </div>
         </div>

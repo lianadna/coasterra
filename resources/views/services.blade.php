@@ -4,9 +4,9 @@
     @include('elements.head')
 
 <body>
-<!-- preloader start-->
+{{-- <!-- preloader start-->
 @include('elements.preloader')
-<!-- preloader end  -->
+<!-- preloader end  --> --}}
 
 <!-- header-section start -->
 <header class="header-section">
@@ -17,7 +17,7 @@
 					<div class="top-bar-content text-center">
 						<div class="text-wrap">
 							<img src="{{ asset('assets/img/icons/calendar-time.svg') }}" alt="icon"/>
-							<span>Join Our Event — New Market, California.</span>
+							<span>Join Our Event (28 Nov, 2026) Demak, Jawa.</span>
 						</div>
 						<a href="{{ route('donations') }}" class="e-primary-btn is-hover-white top-btn">Donate Now</a>
 					</div>
@@ -33,24 +33,16 @@
 						<div class="header-left">
 							<div class="logo-wrap">
 								<a href="{{ route('index') }}">
-									<img src="{{ asset('assets/img/logo/logo.svg') }}" alt="logo"/>
+									<img src="{{ asset('assets/img/template/logo-vector2.svg') }}" alt="logo"/>
 								</a>
 							</div>
 							<nav class="main-menu d-none d-xl-block">
 								<ul>
-									<li class="has-dropdown">
-										<a href="#">Home</a>
-										<ul class="sub-menu">
-											<li><a href="{{ route('index') }}">Home 01</a></li>
-											<li><a href="{{ route(('index2')) }}">Home 02</a></li>
-											<li><a href="{{ route(('index3')) }}">Home 03</a></li>
-											<li><a href="{{ route(('index4')) }}">Home 04</a></li>
-											<li><a href="{{ route(('index5')) }}">Home 05</a></li>
-										</ul>
-									</li>
+									<li><a href="{{ route('index') }}">Home</a></li>
 									<li><a href="{{ route('about') }}">Who we are?</a></li>
 									<li><a href="{{ route('services') }}">Services</a></li>
-									<li class="has-dropdown">
+									{{-- Hide Pages & Blog --}}
+									{{-- <li class="has-dropdown">
 										<a href="#">Pages</a>
 										<ul class="sub-menu">
 											<li>
@@ -86,7 +78,7 @@
 											</li>
 											<li><a href="{{ route(('blogDetails')) }}">Blog Details</a></li>
 										</ul>
-									</li>
+									</li> --}}
 									<li><a href="{{ route('contact') }}">Contact Us</a></li>
 								</ul>
 							</nav>
@@ -98,7 +90,7 @@
 								</div>
 								<div class="header-info-content">
 									<span>Contact Us!</span>
-									<p><a href="tel:+1629555-0129">+1 (629) 555-0129</a></p>
+									<p><a href="tel:+6288888888888">+628 888 888 8888</a></p>
 								</div>
 							</div>
 							<div class="header-btn-wrap d-none d-xl-flex">
@@ -109,11 +101,11 @@
                                     </span>
 								</a>
 							</div>
-							<div class="header-bar open-sidebar d-none d-xl-flex" data-toggle="sidebar">
+							{{-- <div class="header-bar open-sidebar d-none d-xl-flex" data-toggle="sidebar">
 								<div class="bar bar-1"></div>
 								<div class="bar bar-2"></div>
 								<div class="bar bar-3"></div>
-							</div>
+							</div> --}}
 							<div class="header-bar open-mobile-menu d-xl-none" data-toggle="menubar">
 								<div class="bar bar-1"></div>
 								<div class="bar bar-2"></div>
@@ -147,19 +139,10 @@
 		</div>
 		<div class="off-canvas-menu">
 			<ul>
-				<li class="has-dropdown">
-					<a href="#">Home</a>
-					<ul class="sub-menu">
-						<li><a href="{{ route('index') }}">Home 01</a></li>
-						<li><a href="{{ route(('index2')) }}">Home 02</a></li>
-						<li><a href="{{ route(('index3')) }}">Home 03</a></li>
-						<li><a href="{{ route(('index4')) }}">Home 04</a></li>
-						<li><a href="{{ route(('index5')) }}">Home 05</a></li>
-					</ul>
-				</li>
+				<li><a href="{{ route('about') }}">Home</a></li>
 				<li><a href="{{ route('about') }}">Who we are?</a></li>
 				<li><a href="{{ route('services') }}">Services</a></li>
-				<li class="has-dropdown">
+				{{-- <li class="has-dropdown">
 					<a href="#">Pages</a>
 					<ul class="sub-menu">
 						<li><a href="{{ route(('servicesDetails')) }}">Services Details</a></li>
@@ -181,7 +164,7 @@
 						<li><a href="{{ route(('blogStandard')) }}">Blog Standard</a></li>
 						<li><a href="{{ route(('blogDetails')) }}">Blog Details</a></li>
 					</ul>
-				</li>
+				</li> --}}
 				<li><a href="{{ route('contact') }}">Contact Us</a></li>
 			</ul>
 		</div>
@@ -196,7 +179,7 @@
 		<div class="container-fluid">
 			<div class="row g-0">
 				<div class="col-xl-6 col-lg-6">
-					<div class="breadcrumb-content" style="background-image: url(assets/img/bg/breadcrumb-bg.webp)">
+					<div class="breadcrumb-content" style="background-image: url(assets/img/template/service-head1.png)">
 						<div class="breadcrumb-nav" data-aos="fade-up" data-aos-delay="200" data-aos-duration="1000">
 							<ul>
 								<li>
@@ -214,7 +197,7 @@
 					</div>
 				</div>
 				<div class="col-xl-6 col-lg-6 d-none d-lg-block">
-					<div class="breadcrumb-thumb"><img alt="thumb" src="{{ asset('assets/img/thumbs/thumb-1.webp') }}"></div>
+					<div class="breadcrumb-thumb"><img alt="thumb" src="{{ asset('assets/img/template/service-head3.png') }}"></div>
 				</div>
 			</div>
 		</div>
@@ -230,7 +213,7 @@
 						<img alt="icon-1" src="{{ asset('assets/img/icons/icon-2.svg') }}"> <span>What We Do</span>
 					</div>
 					<div class="common-title m-b-0" data-aos="fade-up" data-aos-delay="800" data-aos-duration="1000">
-						<h2>We Offer a Range of Environmental Services to Help You</h2>
+						<h2>We Offer Services to Transform Climate Commitments</h2>
 					</div>
 				</div>
 			</div>
@@ -240,13 +223,13 @@
 				<div class="col-xl-4 m-b-30">
 					<div class="project-card style-service">
 						<div class="thumb">
-							<a href="{{ route(('servicesDetails')) }}"><img alt="thumb-63" src="{{ asset('assets/img/thumbs/thumb-63.webp') }}"></a>
+							<a href="{{ route(('servicesDetails')) }}"><img alt="thumb-63" src="{{ asset('assets/img/template/service-1.png') }}"></a>
 							<div class="tag">
-								<p>No - 01</p>
+								<p>01</p>
 							</div>
 							<div class="content">
-								<h5>Waste Management</h5>
-								<p>Strategies for waste reduction, responsible disposal, and circular-material recovery.</p>
+								<h5>Coastal Assessment</h5>
+								<p>Science-Based risk mapping and data assessment.</p>
 								<div class="join-us">
 									<a class="e-primary-btn has-icon is-hover-white" href="{{ route(('servicesDetails')) }}">Read More <span class="icon-wrap"><span class="icon"><i class="fa-regular fa-arrow-right"></i> <i class="fa-regular fa-arrow-right"></i></span></span></a>
 								</div>
@@ -257,13 +240,13 @@
 				<div class="col-xl-4 m-b-30">
 					<div class="project-card style-service">
 						<div class="thumb">
-							<a href="{{ route(('servicesDetails')) }}"><img alt="thumb-63" src="{{ asset('assets/img/thumbs/thumb-64.webp') }}"></a>
+							<a href="{{ route(('servicesDetails')) }}"><img alt="thumb-63" src="{{ asset('assets/img/template/service-2.png') }}"></a>
 							<div class="tag">
-								<p>No - 02</p>
+								<p>02</p>
 							</div>
 							<div class="content">
-								<h5>Cleaning Ocean</h5>
-								<p>Marine cleanup campaigns and community-driven plastic removal initiatives.</p>
+								<h5>CSR Project Management</h5>
+								<p>End-to-end planning, execution, and partnership management.</p>
 								<div class="join-us">
 									<a class="e-primary-btn has-icon is-hover-white" href="{{ route(('servicesDetails')) }}">Read More <span class="icon-wrap"><span class="icon"><i class="fa-regular fa-arrow-right"></i> <i class="fa-regular fa-arrow-right"></i></span></span></a>
 								</div>
@@ -274,13 +257,13 @@
 				<div class="col-xl-4 m-b-30">
 					<div class="project-card style-service">
 						<div class="thumb">
-							<a href="{{ route(('servicesDetails')) }}"><img alt="thumb-63" src="{{ asset('assets/img/thumbs/thumb-65.webp') }}"></a>
+							<a href="{{ route(('servicesDetails')) }}"><img alt="thumb-63" src="{{ asset('assets/img/template/service-3.png') }}"></a>
 							<div class="tag">
-								<p>No - 03</p>
+								<p>03 (Soon)</p>
 							</div>
 							<div class="content">
-								<h5>Plastic Recycling</h5>
-								<p>Local recycling programs and partnerships to improve plastic collection and reuse.</p>
+								<h5>Climate Education</h5>
+								<p>Capacity Building and awareness for communities, youth, and organizations.</p>
 								<div class="join-us">
 									<a class="e-primary-btn has-icon is-hover-white" href="{{ route(('servicesDetails')) }}">Read More <span class="icon-wrap"><span class="icon"><i class="fa-regular fa-arrow-right"></i> <i class="fa-regular fa-arrow-right"></i></span></span></a>
 								</div>
@@ -291,13 +274,13 @@
 				<div class="col-xl-4 m-b-30">
 					<div class="project-card style-service">
 						<div class="thumb">
-							<a href="{{ route(('servicesDetails')) }}"><img alt="thumb-63" src="{{ asset('assets/img/thumbs/thumb-66.webp') }}"></a>
+							<a href="{{ route(('servicesDetails')) }}"><img alt="thumb-63" src="{{ asset('assets/img/template/service-4.png') }}"></a>
 							<div class="tag">
-								<p>No - 04</p>
+								<p>04 (Soon)</p>
 							</div>
 							<div class="content">
-								<h5>Tree Planting Initiatives</h5>
-								<p>Community tree-planting campaigns to restore green cover and sequester carbon.</p>
+								<h5>ESG Reporting</h5>
+								<p>Impact documentation aligned with global standards.</p>
 								<div class="join-us">
 									<a class="e-primary-btn has-icon is-hover-white" href="{{ route(('servicesDetails')) }}">Read More <span class="icon-wrap"><span class="icon"><i class="fa-regular fa-arrow-right"></i> <i class="fa-regular fa-arrow-right"></i></span></span></a>
 								</div>
@@ -308,13 +291,13 @@
 				<div class="col-xl-4 m-b-30">
 					<div class="project-card style-service">
 						<div class="thumb">
-							<a href="{{ route(('servicesDetails')) }}"><img alt="thumb-63" src="{{ asset('assets/img/thumbs/thumb-67.webp') }}"></a>
+							<a href="{{ route(('servicesDetails')) }}"><img alt="thumb-63" src="{{ asset('assets/img/template/service-5.png') }}"></a>
 							<div class="tag">
-								<p>No - 05</p>
+								<p>05 (Soon)</p>
 							</div>
 							<div class="content">
-								<h5>Eco Restoration</h5>
-								<p>Habitat restoration projects focused on native species recovery and ecosystem health.</p>
+								<h5>Carbon Readiness</h5>
+								<p>Supporting net-zero journey and carbon energy.</p>
 								<div class="join-us">
 									<a class="e-primary-btn has-icon is-hover-white" href="{{ route(('servicesDetails')) }}">Read More <span class="icon-wrap"><span class="icon"><i class="fa-regular fa-arrow-right"></i> <i class="fa-regular fa-arrow-right"></i></span></span></a>
 								</div>
@@ -325,13 +308,13 @@
 				<div class="col-xl-4 m-b-30">
 					<div class="project-card style-service">
 						<div class="thumb">
-							<a href="{{ route(('servicesDetails')) }}"><img alt="thumb-63" src="{{ asset('assets/img/thumbs/thumb-68.webp') }}"></a>
+							<a href="{{ route(('servicesDetails')) }}"><img alt="thumb-63" src="{{ asset('assets/img/template/service-6.png') }}"></a>
 							<div class="tag">
-								<p>No - 06</p>
+								<p>06 (Soon)</p>
 							</div>
 							<div class="content">
-								<h5>Green Energy Audits</h5>
-								<p>Assessments to improve energy efficiency and support the transition to renewable sources.</p>
+								<h5>Blue Carbon Enablement</h5>
+								<p>Mangrove and coastal projects for carbon sequestration.</p>
 								<div class="join-us">
 									<a class="e-primary-btn has-icon is-hover-white" href="{{ route(('servicesDetails')) }}">Read More <span class="icon-wrap"><span class="icon"><i class="fa-regular fa-arrow-right"></i> <i class="fa-regular fa-arrow-right"></i></span></span></a>
 								</div>
@@ -369,39 +352,39 @@
 				<div class="col-xl-4">
 					<div class="service-card">
 						<div class="service-top">
-							<h4>Think Identifying</h4>
+							<h4>Discovery</h4>
 							<div class="number">
 								<span>01</span>
 							</div>
 						</div>
 						<div class="service-content">
-							<p>Many desktop publishing packages and web page editors now use.</p>
+							<p>We understanding our client needs and goals then conduct assessment to build strategy.</p>
 						</div>
 					</div>
 				</div>
 				<div class="col-xl-4">
 					<div class="service-card">
 						<div class="service-top">
-							<h4>Work Planning</h4>
+							<h4>Delivery</h4>
 							<div class="number">
 								<span>02</span>
 							</div>
 						</div>
 						<div class="service-content">
-							<p>Readable english specimen book. It has survived not only five centuries.</p>
+							<p>We design and execute programs for our client or communities programs.</p>
 						</div>
 					</div>
 				</div>
 				<div class="col-xl-4">
 					<div class="service-card">
 						<div class="service-top">
-							<h4>Product Installation</h4>
+							<h4>Reporting</h4>
 							<div class="number">
 								<span>03</span>
 							</div>
 						</div>
 						<div class="service-content">
-							<p>Lorem Ipsum is not simply random text has roots in a piece of classical.</p>
+							<p>We provide clear, structured, and measurable report data to support our client</p>
 						</div>
 					</div>
 				</div>
@@ -412,13 +395,13 @@
 	<!-- process-section end -->
 
 	<!-- dust-recycling-section start -->
-	<section class="dust-recycling-section" style="background-image: url(assets/img/bg/dust-recycling-bg.webp)">
+	<section class="dust-recycling-section" style="background-image: url(assets/img/template/service-head2.png)">
 		<div class="container">
 			<div class="row justify-content-center align-items-xl-start align-items-center">
 				<div class="col-lg-10 col-12 order-2 order-lg-1">
 					<div class="dust-recycle-card" data-aos="fade-up" data-aos-delay="200" data-aos-duration="1000">
 						<div class="dust-recycle-top">
-							<h5>Dust Recycling</h5>
+							<h5>Planting Campaign</h5>
 							<div class="services-4">
 								<div class="service-2">
 									<i class="fa-light fa-badge-check"></i>
@@ -426,7 +409,7 @@
 								</div>
 								<div class="service-2">
 									<i class="fa-light fa-badge-check"></i>
-									<p>Emergency Solution Anytime</p>
+									<p>Anytime Solution</p>
 								</div>
 							</div>
 						</div>
@@ -463,7 +446,7 @@
 	<!-- dust-recycling-section end -->
 
 	<!-- faq-section start -->
-	<section class="faq-section style-service p-t-120 p-b-240" style="background-image: url(assets/img/bg/why-us-bg-3.webp)">
+	<section class="faq-section style-service p-t-120 p-b-240" style="background-image: url(assets/img/template/faq.png)">
 		<div class="container">
 			<div class="row faq">
 				<div class="col-xl-5" data-aos="fade-up" data-aos-delay="200" data-aos-duration="1000">
@@ -477,14 +460,14 @@
 						<p>We support environmental projects with practical solutions, community outreach, and long-term planning to ensure measurable conservation outcomes.</p>
 					</div>
 					<div class="blog-btn">
-						<a class="e-primary-btn has-icon" href="{{ route('contact') }}">Have You Any Questions? <span class="icon-wrap"><span class="icon"><i class="fa-regular fa-arrow-right"></i> <i class="fa-regular fa-arrow-right"></i></span></span></a>
+						<a class="e-primary-btn has-icon" href="{{ route('contact') }}">Do You Have Any Questions? <span class="icon-wrap"><span class="icon"><i class="fa-regular fa-arrow-right"></i> <i class="fa-regular fa-arrow-right"></i></span></span></a>
 					</div>
-					<div class="top-right">
+					{{-- <div class="top-right">
 						<img alt="authors" src="{{ asset('assets/img/authors/author-1.webp') }}">
 						<div class="people-joined">
 							<h5>2603</h5><span>Peoples Registered</span>
 						</div>
-					</div>
+					</div> --}}
 				</div>
 				<div class="col-xl-6" data-aos="fade-up" data-aos-delay="400" data-aos-duration="1000">
 					<div class="accordion faq-accordion" id="accordionFlushExample">
@@ -492,15 +475,15 @@
 							<h2 class="accordion-header"><button aria-controls="flush-collapseOne" aria-expanded="false" class="accordion-button collapsed" data-bs-target="#flush-collapseOne" data-bs-toggle="collapse" type="button"><span class="accordion-title">1.</span>How do I get started? <span class="icon"><span class="icon-plus"></span> <span class="icon-minus"></span></span></button></h2>
 							<div class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample" id="flush-collapseOne">
 								<div class="accordion-body">
-									We provide clear guidance on how to get involved, from volunteer sign-up to organizing local events and supporting fundraising.
+									We provide clear guidance on how to get involved, from volunteer, events and supporting fundraising.
 								</div>
 							</div>
 						</div>
 						<div class="accordion-item">
-							<h2 class="accordion-header"><button aria-controls="flush-collapseTwo" aria-expanded="false" class="accordion-button collapsed" data-bs-target="#flush-collapseTwo" data-bs-toggle="collapse" type="button"><span class="accordion-title">2.</span>What fees do you charge? <span class="icon"><span class="icon-plus"></span> <span class="icon-minus"></span></span></button></h2>
+							<h2 class="accordion-header"><button aria-controls="flush-collapseTwo" aria-expanded="false" class="accordion-button collapsed" data-bs-target="#flush-collapseTwo" data-bs-toggle="collapse" type="button"><span class="accordion-title">2.</span>What does a coastal assessment involve? <span class="icon"><span class="icon-plus"></span> <span class="icon-minus"></span></span></button></h2>
 							<div class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample" id="flush-collapseTwo">
 								<div class="accordion-body">
-									We offer flexible support options and can tailor programs to fit community needs and budgets.
+									We evaluate the coastal or environmental context relevant to your program, identifying opportunities and risks to build an effective strategy.
 								</div>
 							</div>
 						</div>
@@ -513,18 +496,18 @@
 							</div>
 						</div>
 						<div class="accordion-item">
-							<h2 class="accordion-header"><button aria-controls="flush-collapseFour" aria-expanded="false" class="accordion-button collapsed" data-bs-target="#flush-collapseFour" data-bs-toggle="collapse" type="button"><span class="accordion-title">4.</span>What type of company is measured? <span class="icon"><span class="icon-plus"></span> <span class="icon-minus"></span></span></button></h2>
+							<h2 class="accordion-header"><button aria-controls="flush-collapseFour" aria-expanded="false" class="accordion-button collapsed" data-bs-target="#flush-collapseFour" data-bs-toggle="collapse" type="button"><span class="accordion-title">4.</span>What types of organizations do you work with? <span class="icon"><span class="icon-plus"></span> <span class="icon-minus"></span></span></button></h2>
 							<div class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample" id="flush-collapseFour">
 								<div class="accordion-body">
-									We work with a variety of organizations — local groups, NGOs, and municipalities — to deliver effective conservation programs.
+									We work with a variety of organizations including corporates, government, communities, NGOs, and University to deliver effective programs.
 								</div>
 							</div>
 						</div>
 						<div class="accordion-item">
-							<h2 class="accordion-header"><button aria-controls="flush-collapseFive" aria-expanded="false" class="accordion-button collapsed" data-bs-target="#flush-collapseFive" data-bs-toggle="collapse" type="button"><span class="accordion-title">5.</span>How can I safely use files? <span class="icon"><span class="icon-plus"></span> <span class="icon-minus"></span></span></button></h2>
+							<h2 class="accordion-header"><button aria-controls="flush-collapseFive" aria-expanded="false" class="accordion-button collapsed" data-bs-target="#flush-collapseFive" data-bs-toggle="collapse" type="button"><span class="accordion-title">5.</span>How do you measure and report impact? <span class="icon"><span class="icon-plus"></span> <span class="icon-minus"></span></span></button></h2>
 							<div class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample" id="flush-collapseFive">
 								<div class="accordion-body">
-									Use our resources and guidelines to safely participate in field activities, and follow local regulations and safety recommendations.
+									We provide ESG and impact reporting that gives you clear, measurable data to support your sustainability disclosures and demonstrate program outcomes.
 								</div>
 							</div>
 						</div>

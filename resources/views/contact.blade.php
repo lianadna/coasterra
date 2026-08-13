@@ -18,7 +18,7 @@
 							<i class="fa-light fa-location-dot"></i>
 						</div>
 						<div class="service-content">
-							<p>2972 Westheimer Rd. Santa Ana,<br> Illinois 85486 </p>
+							<p>Indonesia</p>
 						</div>
 						<div class="i-shape">
 							<i class="fa-light fa-location-dot"></i>
@@ -33,8 +33,7 @@
 							<i class="fa-light fa-phone-volume"></i>
 						</div>
 						<div class="service-content">
-							<p>+02 (54) 669 - 2589 <br>
-								+00 (307) 555 - 0133 </p>
+							<p>+628 888 888 8888</p>
 						</div>
 						<div class="i-shape">
 							<i class="fa-light fa-phone-volume"></i>
@@ -49,8 +48,7 @@
 							<i class="fa-light fa-envelope"></i>
 						</div>
 						<div class="service-content">
-							<p>bizcase.info@example.com
-								support@example.com</p>
+							<p>coasterra.id@gmail.com</p>
 						</div>
 						<div class="i-shape">
 							<i class="fa-light fa-envelope"></i>
@@ -148,7 +146,7 @@
 	<!-- map-section start -->
 	<div class="map-section">
 		<div class="contact-map" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200">
-			<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3154.9740031200513!2d-122.44247972367066!3d37.74375411394556!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x808f7e739760c5d9%3A0x9ad85f5ebc3112d4!2s5214f%20Diamond%20Heights%20Blvd%20%23553%2C%20San%20Francisco%2C%20CA%2094131%2C%20USA!5e0!3m2!1sen!2sbd!4v1743169375746!5m2!1sen!2sbd" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+			<iframe src="https://www.google.com/maps?q=indonesia&amp;z=5&amp;t=m&amp;hl=en&amp;output=embed" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
 		</div>
 	</div>
 	<!-- map-section end -->

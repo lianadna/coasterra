@@ -10,7 +10,7 @@
 								<i class="fa-solid fa-paper-plane"></i>
 							</div>
 						</div>
-						<h3>support.econest@gmail.com</h3>
+						<h3>coasterra.id@gmail.com</h3>
 						<p>Send a Email</p>
 					</a>
 					<a href="tel:+70264566579" class="contact-info">
@@ -20,7 +20,7 @@
 								<i class="fa-solid fa-phone-arrow-up-right"></i>
 							</div>
 						</div>
-						<h3>+70 264 566 579</h3>
+						<h3>+62 888 888 888</h3>
 						<p>Any Time Call Us</p>
 					</a>
 					<a href="#" class="contact-info">
@@ -30,7 +30,7 @@
 								<i class="fa-solid fa-location-dot"></i>
 							</div>
 						</div>
-						<h3>Jones Street, New York, USA</h3>
+						<h3>Indonesia</h3>
 						<p>Our Address</p>
 					</a>
 				</div>

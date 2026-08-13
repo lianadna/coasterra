@@ -6,7 +6,7 @@
 					<div class="top-bar-content text-center">
 						<div class="text-wrap">
 							<img src="{{ asset('assets/img/icons/calendar-time.svg') }}" alt="icon"/>
-							<span>Join Our Event (28 Nov, 2026) New Market, California.</span>
+							<span>Join Our Event (28 Nov, 2026) Demak, Jawa.</span>
 						</div>
 						<a href="{{ route('donations') }}" class="e-primary-btn is-hover-white top-btn">Donate Now</a>
 					</div>
@@ -22,12 +22,13 @@
 						<div class="header-left">
 							<div class="logo-wrap">
 								<a href="{{ route('index') }}">
-									<img src="{{ asset('assets/img/logo/logo.svg') }}" alt="logo"/>
+									<img src="{{ asset('assets/img/template/logo-vector2.svg') }}" alt="logo"/>
 								</a>
 							</div>
 							<nav class="main-menu d-none d-xl-block">
 								<ul>
-									<li class="has-dropdown">
+									<li><a href="{{ route('index') }}">Home</a></li>
+									{{-- <li class="has-dropdown">
 										<a href="#">Home</a>
 										<ul class="sub-menu">
 											<li><a href="{{ route('index') }}">Home 01</a></li>
@@ -36,14 +37,15 @@
 											<li><a href="{{ route(('index4')) }}">Home 04</a></li>
 											<li><a href="{{ route(('index5')) }}">Home 05</a></li>
 										</ul>
-									</li>
+									</li> --}}
 									<li>
 										<a href="{{ route('about') }}">Who we are?</a>
 									</li>
 									<li>
 										<a href="{{ route('services') }}">Services</a>
 									</li>
-									<li class="has-dropdown">
+									{{-- Hide Pages & Blog --}}
+									{{-- <li class="has-dropdown">
 										<a href="#">Pages</a>
 										<ul class="sub-menu">
 											<li>
@@ -89,7 +91,7 @@
 												<a href="{{ route(('blogDetails')) }}">Blog Details</a>
 											</li>
 										</ul>
-									</li>
+									</li> --}}
 									<li>
 										<a href="{{ route('contact') }}">Contact Us</a>
 									</li>
@@ -104,7 +106,7 @@
 								<div class="header-info-content">
 									<span>Contact Us!</span>
 									<p>
-										<a href="tel:+1629555-0129">+1 (629) 555-0129</a>
+										<a href="tel:+62888888888">+62 888 888 888</a>
 									</p>
 								</div>
 							</div>
@@ -114,11 +116,11 @@
 									<span class="icon-wrap"><span class="icon"><i class="fa-regular fa-arrow-right"></i><i class="fa-regular fa-arrow-right"></i></span></span>
 								</a>
 							</div>
-							<div class="header-bar open-sidebar d-none d-xl-flex" data-toggle="sidebar">
+							{{-- <div class="header-bar open-sidebar d-none d-xl-flex" data-toggle="sidebar">
 								<div class="bar bar-1"></div>
 								<div class="bar bar-2"></div>
 								<div class="bar bar-3"></div>
-							</div>
+							</div> --}}
 							<div class="header-bar open-mobile-menu d-xl-none" data-toggle="menubar">
 								<div class="bar bar-1"></div>
 								<div class="bar bar-2"></div>

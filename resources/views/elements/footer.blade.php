@@ -47,9 +47,11 @@
 					<h3 class="w-title">Our Services</h3>
 					<ul>
 						<li><a href=" ">Coastal Assessment</a></li>
-						<li><a href=" ">Climae Education Awareness</a></li>
-						<li><a href=" ">ESG & CSR Implementation</a></li>
-						<li><a href=" ">Blue Carbon Readiness</a></li>
+						<li><a href=" ">CSR Project Management</a></li>
+						<li><a href=" ">Climate Education</a></li>
+						<li><a href=" ">ESG Reporting</a></li>
+						<li><a href=" ">Carbon Readiness</a></li>
+						<li><a href=" ">Blue Carbon Enablement</a></li>
 					</ul>
 				</div>
 			</div>
