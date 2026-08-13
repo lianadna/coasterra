@@ -5,7 +5,7 @@
 				<div class="footer-widget">
 					<div class="about-widget">
 						<div class="footer-logo">
-							<a href="{{ route('index') }}"><img alt="logo" src="{{ asset('assets/img/logo/logo-coasterra.svg') }}"></a>
+							<a href="{{ route('index') }}"><img alt="logo" src="{{ asset('assets/img/template/logo-vector.svg') }}"></a>
 						</div>
 						<div class="text">
 							<p>Nature-Based Climate Solutions for Coastal Resilience & Empowered Communities.</p>

@@ -1769,7 +1769,7 @@
 					<div class="about-widget">
 						<div class="footer-logo">
 							<a href="{{ route('index') }}">
-								<img src="{{ asset('assets/img/logo/logo-coasterra.svg') }}" alt="logo"/>
+								<img src="{{ asset('assets/img/template/logo-vector.svg') }}" alt="logo"/>
 							</a>
 						</div>
 						<div class="text">
