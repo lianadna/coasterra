@@ -33,7 +33,7 @@
 							<i class="fa-light fa-phone-volume"></i>
 						</div>
 						<div class="service-content">
-							<p>+628 888 888 8888</p>
+							<p>+62 XXX XXX XXX</p>
 						</div>
 						<div class="i-shape">
 							<i class="fa-light fa-phone-volume"></i>

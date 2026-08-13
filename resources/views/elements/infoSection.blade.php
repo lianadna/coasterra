@@ -20,7 +20,7 @@
 								<i class="fa-solid fa-phone-arrow-up-right"></i>
 							</div>
 						</div>
-						<h3>+62 888 888 888</h3>
+						<h3>+62 XXX XXX XXX</h3>
 						<p>Any Time Call Us</p>
 					</a>
 					<a href="#" class="contact-info">
