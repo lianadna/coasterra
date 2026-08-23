@@ -5,8 +5,8 @@
 	
 <body>
 	
-{{-- <!-- preloader start-->
-@include('elements.preloader') --}}
+<!-- preloader start-->
+@include('elements.preloader')
 <!-- preloader end  -->
 
 <!-- header-section start -->
@@ -357,7 +357,7 @@
 						<div class="positioned-shape">
 							<div class="shape-wrapped-thumb-2">
 								<div class="video-thumb">
-									<img src="{{ asset('assets/img/template/about2.png') }}" alt="thumb"/>
+									<img src="{{ asset('assets/img/template/about3.png') }}" alt="thumb"/>
 									<a href="https://www.youtube.com/watch?v=fLeJJPxua3E&amp;ab_channel=Motiversity" data-fancybox="" class="video-play-btn">
 										<i class="fa-solid fa-play"></i>
 									</a>
@@ -1855,7 +1855,7 @@
 								<p>Support@example.com</p>
 							</div>
 						</a>
-						<a href="tel:+70264566579" class="phone">
+						<a href="tel:+62XXXXXXXXX" class="phone">
 							<div class="icon">
 								<i class="fa-solid fa-phone-arrow-up-right"></i>
 							</div>

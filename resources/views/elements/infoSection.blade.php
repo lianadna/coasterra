@@ -13,7 +13,7 @@
 						<h3>coasterra.id@gmail.com</h3>
 						<p>Send a Email</p>
 					</a>
-					<a href="tel:+70264566579" class="contact-info">
+					<a href="tel:+>+62XXXXXXXXX" class="contact-info">
 						<div class="icon-wrap">
 							<div class="icon-shape"></div>
 							<div class="icon">
