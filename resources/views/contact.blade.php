@@ -135,10 +135,10 @@
 			</div>
 		</div>
 		<div class="c-shape-1">
-			<img src="{{ asset('assets/img/shapes/shape-34.webp') }}" alt="shape">
+			<img src="{{ asset('assets/img/template/contact1.png') }}" alt="shape">
 		</div>
 		<div class="c-shape-2">
-			<img src="{{ asset('assets/img/shapes/shape-35.webp') }}" alt="shape">
+			<img src="{{ asset('assets/img/template/contact2.png') }}" alt="shape">
 		</div>
 	</div>
 	<!-- contact-section end -->
