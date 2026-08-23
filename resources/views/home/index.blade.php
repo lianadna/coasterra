@@ -1199,14 +1199,14 @@
 						<div class="swiper-slide">
 							<div class="project-card">
 								<div class="thumb">
-									<a href="#project-session"><img alt="thumb-11" src="{{ asset('assets/img/template/project_demak2.png') }}"></a>
+									<a href="#project-session"><img alt="thumb-11" src="{{ asset('assets/img/template/project-mangrove.png') }}"></a>
 									<div class="number">
 										<a href="#project-session">On Going</a>
 									</div>
 									<div class="content">
-										<h5>Pivot Project</h5>
-										<p>Assess climate risks, implement nature-based interventions, engage local communities, 
-										and measure environmental and socioeconomic impacts
+										<h5>Mangrove Research</h5>
+										<p> A comprehensive examination of mangrove ecosystem structure, biodiversity, and ecological function 
+											to deepen our understanding of these coastal impacts
 										</p>
 										<div class="details-btn">
 											<a class="e-primary-btn is-hover-white has-icon" href="#project-session">View
