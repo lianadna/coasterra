@@ -22,7 +22,7 @@
             </div>
             <div class="col-xl-6 col-lg-6 d-none d-lg-block">
                 <div class="breadcrumb-thumb">
-                    <img src="{{ asset('assets/img/template/service-head3.png') }}" alt="thumb" />
+                    <img src="{{ asset('assets/img/template/service-head2.png') }}" alt="thumb" />
                 </div>
             </div>
         </div>

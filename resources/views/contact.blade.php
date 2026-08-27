@@ -33,7 +33,7 @@
 							<i class="fa-light fa-phone-volume"></i>
 						</div>
 						<div class="service-content">
-							<p>+628 888 888 8888</p>
+							<p>+62 XXX XXX XXX</p>
 						</div>
 						<div class="i-shape">
 							<i class="fa-light fa-phone-volume"></i>
@@ -135,10 +135,10 @@
 			</div>
 		</div>
 		<div class="c-shape-1">
-			<img src="{{ asset('assets/img/shapes/shape-34.webp') }}" alt="shape">
+			<img src="{{ asset('assets/img/template/contact1.png') }}" alt="shape">
 		</div>
 		<div class="c-shape-2">
-			<img src="{{ asset('assets/img/shapes/shape-35.webp') }}" alt="shape">
+			<img src="{{ asset('assets/img/template/contact2.png') }}" alt="shape">
 		</div>
 	</div>
 	<!-- contact-section end -->

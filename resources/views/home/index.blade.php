@@ -5,8 +5,8 @@
 	
 <body>
 	
-{{-- <!-- preloader start-->
-@include('elements.preloader') --}}
+<!-- preloader start-->
+@include('elements.preloader')
 <!-- preloader end  -->
 
 <!-- header-section start -->
@@ -77,7 +77,7 @@
 						</div>
 						<div class="header-info-content">
 							<span>Contact Us!</span>
-							<p><a href="tel:+6288888888888">+628 888 888 8888</a></p>
+							<p><a href="tel:+62XXXXXXXXX">+62 XXX XXX XXX</a></p>
 						</div>
 					</div>
 					<div class="header-btn-wrap d-none d-xl-flex">
@@ -357,7 +357,7 @@
 						<div class="positioned-shape">
 							<div class="shape-wrapped-thumb-2">
 								<div class="video-thumb">
-									<img src="{{ asset('assets/img/template/about2.png') }}" alt="thumb"/>
+									<img src="{{ asset('assets/img/template/about3.png') }}" alt="thumb"/>
 									<a href="https://www.youtube.com/watch?v=fLeJJPxua3E&amp;ab_channel=Motiversity" data-fancybox="" class="video-play-btn">
 										<i class="fa-solid fa-play"></i>
 									</a>
@@ -1199,14 +1199,14 @@
 						<div class="swiper-slide">
 							<div class="project-card">
 								<div class="thumb">
-									<a href="#project-session"><img alt="thumb-11" src="{{ asset('assets/img/template/project_demak2.png') }}"></a>
+									<a href="#project-session"><img alt="thumb-11" src="{{ asset('assets/img/template/project-mangrove.png') }}"></a>
 									<div class="number">
 										<a href="#project-session">On Going</a>
 									</div>
 									<div class="content">
-										<h5>Pivot Project</h5>
-										<p>Assess climate risks, implement nature-based interventions, engage local communities, 
-										and measure environmental and socioeconomic impacts
+										<h5>Mangrove Research</h5>
+										<p> A comprehensive examination of mangrove ecosystem structure, biodiversity, and ecological function 
+											to deepen our understanding of these coastal impacts
 										</p>
 										<div class="details-btn">
 											<a class="e-primary-btn is-hover-white has-icon" href="#project-session">View
@@ -1855,7 +1855,7 @@
 								<p>Support@example.com</p>
 							</div>
 						</a>
-						<a href="tel:+70264566579" class="phone">
+						<a href="tel:+62XXXXXXXXX" class="phone">
 							<div class="icon">
 								<i class="fa-solid fa-phone-arrow-up-right"></i>
 							</div>

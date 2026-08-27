@@ -13,14 +13,14 @@
 						<h3>coasterra.id@gmail.com</h3>
 						<p>Send a Email</p>
 					</a>
-					<a href="tel:+70264566579" class="contact-info">
+					<a href="tel:+>+62XXXXXXXXX" class="contact-info">
 						<div class="icon-wrap">
 							<div class="icon-shape"></div>
 							<div class="icon">
 								<i class="fa-solid fa-phone-arrow-up-right"></i>
 							</div>
 						</div>
-						<h3>+62 888 888 888</h3>
+						<h3>+62 XXX XXX XXX</h3>
 						<p>Any Time Call Us</p>
 					</a>
 					<a href="#" class="contact-info">

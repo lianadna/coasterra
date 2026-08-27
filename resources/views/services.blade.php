@@ -90,7 +90,7 @@
 								</div>
 								<div class="header-info-content">
 									<span>Contact Us!</span>
-									<p><a href="tel:+6288888888888">+628 888 888 8888</a></p>
+									<p><a href="tel:+62XXXXXXXXX">+62 XXX XXX XXX</a></p>
 								</div>
 							</div>
 							<div class="header-btn-wrap d-none d-xl-flex">
@@ -197,7 +197,7 @@
 					</div>
 				</div>
 				<div class="col-xl-6 col-lg-6 d-none d-lg-block">
-					<div class="breadcrumb-thumb"><img alt="thumb" src="{{ asset('assets/img/template/service-head3.png') }}"></div>
+					<div class="breadcrumb-thumb"><img alt="thumb" src="{{ asset('assets/img/template/service-head2.png') }}"></div>
 				</div>
 			</div>
 		</div>

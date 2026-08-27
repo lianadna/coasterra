@@ -106,7 +106,7 @@
 								<div class="header-info-content">
 									<span>Contact Us!</span>
 									<p>
-										<a href="tel:+62888888888">+62 888 888 888</a>
+										<a href="tel:+62XXXXXXXXX">+62 XXX XXX XXX</a>
 									</p>
 								</div>
 							</div>
