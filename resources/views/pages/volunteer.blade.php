@@ -1,8 +1,11 @@
 @extends('layout.layout')
 
+@section('title', 'Our Team - Coasterra')
+@section('meta_description', 'Meet the team behind Coasterra and the people working to advance sustainable and resilient coastal solutions in Indonesia.')
+
 @php
     $title='Volunteers';
-    $subTitle='We Are Friends';
+    $subTitle='Coasterra Team';
 @endphp
 
 @section('content')
@@ -11,237 +14,47 @@
 	<section class="volunteer-section p-t-100">
 		<div class="container">
 			<div class="row" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="600">
-				<div class="col-xl-3 m-b-30">
-					<div class="volunteer-card">
-						<a href="{{ route(('volunteerDetails')) }}">
-							<div class="thumb">
-								<img src="{{ asset('assets/img/thumbs/thumb-17.webp') }}" alt="thumb-17">
-							</div>
-							<div class="author-info">
-								<h5>Joshua Sendu</h5>
-								<p>CEO-Founder</p>
-							</div>
-						</a>
-						<div class="socials">
-							<button class="share-button">
-								<i class="fa-light fa-share-nodes"></i>
-							</button>
-							<div class="social-links">
-								<a href="https://facebook.com">
-									<i class="fab fa-facebook-f"></i>
-								</a>
-								<a href="https://twitter.com">
-									<i class="fab fa-x-twitter"></i>
-								</a>
-								<a href="https://www.instagram.com">
-									<i class="fab fa-instagram"></i>
-								</a>
-							</div>
-						</div>
-					</div>
-				</div>
-				<div class="col-xl-3 m-b-30">
-					<div class="volunteer-card">
-						<a href="{{ route(('volunteerDetails')) }}">
-							<div class="thumb">
-								<img src="{{ asset('assets/img/thumbs/thumb-18.webp') }}" alt="thumb-18">
-							</div>
-							<div class="author-info">
-								<h5>John Maxwell</h5>
-								<p>Team Leader</p>
-							</div>
-						</a>
-						<div class="socials">
-							<button class="share-button">
-								<i class="fa-light fa-share-nodes"></i>
-							</button>
-							<div class="social-links">
-								<a href="https://facebook.com">
-									<i class="fab fa-facebook-f"></i>
-								</a>
-								<a href="https://twitter.com">
-									<i class="fab fa-x-twitter"></i>
-								</a>
-								<a href="https://www.instagram.com">
-									<i class="fab fa-instagram"></i>
-								</a>
+				@forelse ($volunteers as $volunteer)
+					<div class="col-xl-3 m-b-30">
+						<div class="volunteer-card">
+							<a href="{{ route('volunteerDetails', $volunteer) }}">
+								<div class="thumb">
+									<img src="{{ $volunteer->image ? Storage::url($volunteer->image) : asset('assets/img/thumbs/thumb-17.webp') }}"
+										alt="{{ $volunteer->name }}">
+								</div>
+								<div class="author-info">
+									<h5>{{ $volunteer->name }}</h5>
+									<p>{{ $volunteer->role }}</p>
+								</div>
+							</a>
+							<div class="socials">
+								<button class="share-button">
+									<i class="fa-light fa-share-nodes"></i>
+								</button>
+								<div class="social-links">
+									@if ($volunteer->instagram_url)
+										<a href="{{ $volunteer->instagram_url }}" target="_blank" rel="noopener">
+											<i class="fab fa-instagram"></i>
+										</a>
+									@endif
+									@if ($volunteer->linkedin_url)
+										<a href="{{ $volunteer->linkedin_url }}" target="_blank" rel="noopener">
+											<i class="fab fa-linkedin-in"></i>
+										</a>
+									@endif
+								</div>
 							</div>
 						</div>
 					</div>
-				</div>
-				<div class="col-xl-3 m-b-30">
-					<div class="volunteer-card">
-						<a href="{{ route(('volunteerDetails')) }}">
-							<div class="thumb">
-								<img src="{{ asset('assets/img/thumbs/thumb-19.webp') }}" alt="thumb-19">
-							</div>
-							<div class="author-info">
-								<h5>Bm Ashik (Moni)</h5>
-								<p>Sr. Volunteer</p>
-							</div>
-						</a>
-						<div class="socials">
-							<button class="share-button">
-								<i class="fa-light fa-share-nodes"></i>
-							</button>
-							<div class="social-links">
-								<a href="https://facebook.com">
-									<i class="fab fa-facebook-f"></i>
-								</a>
-								<a href="https://twitter.com">
-									<i class="fab fa-x-twitter"></i>
-								</a>
-								<a href="https://www.instagram.com">
-									<i class="fab fa-instagram"></i>
-								</a>
-							</div>
-						</div>
+				@empty
+					<div class="col-12 text-center">
+						<p>No volunteers listed yet.</p>
 					</div>
-				</div>
-				<div class="col-xl-3 m-b-30">
-					<div class="volunteer-card">
-						<a href="{{ route(('volunteerDetails')) }}">
-							<div class="thumb">
-								<img src="{{ asset('assets/img/thumbs/thumb-20.webp') }}" alt="thumb-20">
-							</div>
-							<div class="author-info">
-								<h5>Denial Pasha</h5>
-								<p>Volunteer</p>
-							</div>
-						</a>
-						<div class="socials">
-							<button class="share-button">
-								<i class="fa-light fa-share-nodes"></i>
-							</button>
-							<div class="social-links">
-								<a href="https://facebook.com">
-									<i class="fab fa-facebook-f"></i>
-								</a>
-								<a href="https://twitter.com">
-									<i class="fab fa-x-twitter"></i>
-								</a>
-								<a href="https://www.instagram.com">
-									<i class="fab fa-instagram"></i>
-								</a>
-							</div>
-						</div>
-					</div>
-				</div>
-				<div class="col-xl-3 m-b-30">
-					<div class="volunteer-card">
-						<a href="{{ route(('volunteerDetails')) }}">
-							<div class="thumb">
-								<img src="{{ asset('assets/img/thumbs/thumb-78.webp') }}" alt="thumb-78">
-							</div>
-							<div class="author-info">
-								<h5>Michael Karen</h5>
-								<p>CEO-Founder</p>
-							</div>
-						</a>
-						<div class="socials">
-							<button class="share-button">
-								<i class="fa-light fa-share-nodes"></i>
-							</button>
-							<div class="social-links">
-								<a href="https://facebook.com">
-									<i class="fab fa-facebook-f"></i>
-								</a>
-								<a href="https://twitter.com">
-									<i class="fab fa-x-twitter"></i>
-								</a>
-								<a href="https://www.instagram.com">
-									<i class="fab fa-instagram"></i>
-								</a>
-							</div>
-						</div>
-					</div>
-				</div>
-				<div class="col-xl-3 m-b-30">
-					<div class="volunteer-card">
-						<a href="{{ route(('volunteerDetails')) }}">
-							<div class="thumb">
-								<img src="{{ asset('assets/img/thumbs/thumb-79.webp') }}" alt="thumb-79">
-							</div>
-							<div class="author-info">
-								<h5>Jessica Lisa</h5>
-								<p>CEO-Founder</p>
-							</div>
-						</a>
-						<div class="socials">
-							<button class="share-button">
-								<i class="fa-light fa-share-nodes"></i>
-							</button>
-							<div class="social-links">
-								<a href="https://facebook.com">
-									<i class="fab fa-facebook-f"></i>
-								</a>
-								<a href="https://twitter.com">
-									<i class="fab fa-x-twitter"></i>
-								</a>
-								<a href="https://www.instagram.com">
-									<i class="fab fa-instagram"></i>
-								</a>
-							</div>
-						</div>
-					</div>
-				</div>
-				<div class="col-xl-3 m-b-30">
-					<div class="volunteer-card">
-						<a href="{{ route(('volunteerDetails')) }}">
-							<div class="thumb">
-								<img src="{{ asset('assets/img/thumbs/thumb-80.webp') }}" alt="thumb-80">
-							</div>
-							<div class="author-info">
-								<h5>Thomas Anthony</h5>
-								<p>Sr. Volunteer</p>
-							</div>
-						</a>
-						<div class="socials">
-							<button class="share-button">
-								<i class="fa-light fa-share-nodes"></i>
-							</button>
-							<div class="social-links">
-								<a href="https://facebook.com">
-									<i class="fab fa-facebook-f"></i>
-								</a>
-								<a href="https://twitter.com">
-									<i class="fab fa-x-twitter"></i>
-								</a>
-								<a href="https://www.instagram.com">
-									<i class="fab fa-instagram"></i>
-								</a>
-							</div>
-						</div>
-					</div>
-				</div>
-				<div class="col-xl-3 m-b-30">
-					<div class="volunteer-card">
-						<a href="{{ route(('volunteerDetails')) }}">
-							<div class="thumb">
-								<img src="{{ asset('assets/img/thumbs/thumb-81.webp') }}" alt="thumb-81">
-							</div>
-							<div class="author-info">
-								<h5>Brandon Samuel</h5>
-								<p>Volunteer</p>
-							</div>
-						</a>
-						<div class="socials">
-							<button class="share-button">
-								<i class="fa-light fa-share-nodes"></i>
-							</button>
-							<div class="social-links">
-								<a href="https://facebook.com">
-									<i class="fab fa-facebook-f"></i>
-								</a>
-								<a href="https://twitter.com">
-									<i class="fab fa-x-twitter"></i>
-								</a>
-								<a href="https://www.instagram.com">
-									<i class="fab fa-instagram"></i>
-								</a>
-							</div>
-						</div>
-					</div>
+				@endforelse
+			</div>
+			<div class="row justify-content-center text-center m-t-20">
+				<div class="col-xl-6">
+					@include('elements.pagination', ['paginator' => $volunteers])
 				</div>
 			</div>
 		</div>

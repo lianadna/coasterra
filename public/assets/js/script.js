@@ -188,7 +188,8 @@
             effect: 'fade',
             fadeEffect: {crossFade: true},
             autoplay: {
-                delay: 5000,
+                delay: 9000,
+                pauseOnMouseEnter: true,
                 waitForTransition: true,
                 disableOnInteraction: false
             },
@@ -216,7 +217,8 @@
             effect: 'fade',
             fadeEffect: {crossFade: true},
             autoplay: {
-                delay: 5000,
+                delay: 9000,
+                pauseOnMouseEnter: true,
                 waitForTransition: true,
                 disableOnInteraction: false
             },
@@ -244,7 +246,8 @@
             effect: 'fade',
             fadeEffect: {crossFade: true},
             autoplay: {
-                delay: 5000,
+                delay: 9000,
+                pauseOnMouseEnter: true,
                 waitForTransition: true,
                 disableOnInteraction: false
             },
@@ -279,7 +282,9 @@
             centeredSlides: true,
 
             autoplay: {
-                delay: 3000,
+                delay: 7000,
+                pauseOnMouseEnter: true,
+                disableOnInteraction: false,
             },
 
             pagination: {
@@ -322,7 +327,9 @@
             centeredSlides: true,
 
             autoplay: {
-                delay: 3000,
+                delay: 7000,
+                pauseOnMouseEnter: true,
+                disableOnInteraction: false,
             },
 
             pagination: {
@@ -365,7 +372,9 @@
             paginationClickable: true,
 
             autoplay: {
-                delay: 3000,
+                delay: 7000,
+                pauseOnMouseEnter: true,
+                disableOnInteraction: false,
             },
 
             pagination: {
@@ -412,7 +421,9 @@
             speed: 1000,
 
             autoplay: {
-                delay: 3000,
+                delay: 7000,
+                pauseOnMouseEnter: true,
+                disableOnInteraction: false,
             },
 
             pagination: {
@@ -455,7 +466,9 @@
             speed: 1000,
 
             autoplay: {
-                delay: 3000,
+                delay: 7000,
+                pauseOnMouseEnter: true,
+                disableOnInteraction: false,
             },
 
             pagination: {
@@ -501,7 +514,9 @@
             centeredSlides: true,
 
             autoplay: {
-                delay: 3000,
+                delay: 7000,
+                pauseOnMouseEnter: true,
+                disableOnInteraction: false,
             },
 
             pagination: {
@@ -602,7 +617,9 @@
             slidesPerColumn: 1,
             paginationClickable: true,
             autoplay: {
-                delay: 3000,
+                delay: 7000,
+                pauseOnMouseEnter: true,
+                disableOnInteraction: false,
             },
 
             pagination: {
@@ -648,7 +665,9 @@
             slidesPerColumn: 1,
             paginationClickable: true,
             autoplay: {
-                delay: 3000,
+                delay: 7000,
+                pauseOnMouseEnter: true,
+                disableOnInteraction: false,
             },
 
             pagination: {
@@ -691,7 +710,9 @@
             slidesPerColumn: 1,
             paginationClickable: true,
             autoplay: {
-                delay: 3000,
+                delay: 7000,
+                pauseOnMouseEnter: true,
+                disableOnInteraction: false,
             },
 
             pagination: {
@@ -762,7 +783,9 @@
             slidesPerColumn: 1,
             paginationClickable: true,
             autoplay: {
-                delay: 3000,
+                delay: 7000,
+                pauseOnMouseEnter: true,
+                disableOnInteraction: false,
             },
 
             pagination: {

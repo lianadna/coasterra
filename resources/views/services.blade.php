@@ -1,332 +1,61 @@
-<!DOCTYPE html>
-<html lang="en">
+@extends('layout.layout')
 
-    @include('elements.head')
+@section('title', 'Our Services - Coasterra')
+@section('meta_description', 'Explore Coasterra’s services and solutions supporting the sustainability and resilience of Indonesia’s coastal areas.')
 
-<body>
-{{-- <!-- preloader start-->
-@include('elements.preloader')
-<!-- preloader end  --> --}}
+@php
+    $title='Services';
+    $subTitle='Service';
+@endphp
 
-<!-- header-section start -->
-<header class="header-section">
-	<div class="top-bar d-none d-md-block">
-		<div class="container-fluid">
-			<div class="row">
-				<div class="col-xl-12">
-					<div class="top-bar-content text-center">
-						<div class="text-wrap">
-							<img src="{{ asset('assets/img/icons/calendar-time.svg') }}" alt="icon"/>
-							<span>Join Our Event (28 Nov, 2026) Demak, Jawa.</span>
-						</div>
-						<a href="{{ route('donations') }}" class="e-primary-btn is-hover-white top-btn">Donate Now</a>
-					</div>
+@section('content')
+    <!-- services-section start -->
+    <section class="services-section bg-cream p-t-100 p-b-70">
+	<div class="container">
+		<div class="row justify-content-center text-center m-b-50 m-b-xs-40">
+			<div class="col-xl-6">
+				<div class="common-subtitle" data-aos="fade-up" data-aos-delay="600" data-aos-duration="1000">
+					<span>What We Do</span>
+				</div>
+				<div class="common-title m-b-0" data-aos="fade-up" data-aos-delay="800" data-aos-duration="1000">
+					<h2>We Offer Services to Transform Climate Commitments</h2>
 				</div>
 			</div>
 		</div>
 	</div>
-	<div class="header-bottom">
-		<div class="container-fluid">
-			<div class="row">
-				<div class="col-xl-12">
-					<div class="header-bottom-layout">
-						<div class="header-left">
-							<div class="logo-wrap">
-								<a href="{{ route('index') }}">
-									<img src="{{ asset('assets/img/template/logo-vector2.svg') }}" alt="logo"/>
-								</a>
-							</div>
-							<nav class="main-menu d-none d-xl-block">
-								<ul>
-									<li><a href="{{ route('index') }}">Home</a></li>
-									<li><a href="{{ route('about') }}">Who we are?</a></li>
-									<li><a href="{{ route('services') }}">Services</a></li>
-									{{-- Hide Pages & Blog --}}
-									{{-- <li class="has-dropdown">
-										<a href="#">Pages</a>
-										<ul class="sub-menu">
-											<li>
-												<a href="{{ route(('servicesDetails')) }}">Services Details</a>
-											</li>
-											<li><a href="{{ route('project') }}">Projects</a></li>
-											<li>
-												<a href="{{ route(('projectDetails')) }}">Project Details</a>
-											</li>
-											<li><a href="{{ route('camping') }}">Camping</a></li>
-											<li>
-												<a href="{{ route(('campingDetails')) }}">Camping Details</a>
-											</li>
-											<li>
-												<a href="{{ route(('campingDonation')) }}">Camping Donation</a>
-											</li>
-											<li><a href="{{ route('donations') }}">Donation</a></li>
-											<li>
-												<a href="{{ route(('beVolunteer')) }}">Become a Volunteer</a>
-											</li>
-											<li><a href="{{ route('volunteer') }}">Volunteers</a></li>
-											<li>
-												<a href="{{ route(('volunteerDetails')) }}">Volunteer Details</a>
-											</li>
-										</ul>
-									</li>
-									<li class="has-dropdown">
-										<a href="#">Blog</a>
-										<ul class="sub-menu">
-											<li><a href="{{ route(('blogGrid')) }}">Blog Grid</a></li>
-											<li>
-												<a href="{{ route(('blogStandard')) }}">Blog Standard</a>
-											</li>
-											<li><a href="{{ route(('blogDetails')) }}">Blog Details</a></li>
-										</ul>
-									</li> --}}
-									<li><a href="{{ route('contact') }}">Contact Us</a></li>
-								</ul>
-							</nav>
-						</div>
-						<div class="header-right">
-							<div class="header-info d-none d-xl-flex">
-								<div class="header-info-icon">
-									<i class="fa-regular fa-phone-volume"></i>
-								</div>
-								<div class="header-info-content">
-									<span>Contact Us!</span>
-									<p><a href="tel:+62XXXXXXXXX">+62 XXX XXX XXX</a></p>
-								</div>
-							</div>
-							<div class="header-btn-wrap d-none d-xl-flex">
-								<a href="{{ route('services') }}" class="e-primary-btn has-icon">
-									Explore More
-									<span class="icon-wrap">
-                                        <span class="icon"><i class="fa-regular fa-arrow-right"></i><i class="fa-regular fa-arrow-right"></i></span>
-                                    </span>
-								</a>
-							</div>
-							{{-- <div class="header-bar open-sidebar d-none d-xl-flex" data-toggle="sidebar">
-								<div class="bar bar-1"></div>
-								<div class="bar bar-2"></div>
-								<div class="bar bar-3"></div>
-							</div> --}}
-							<div class="header-bar open-mobile-menu d-xl-none" data-toggle="menubar">
-								<div class="bar bar-1"></div>
-								<div class="bar bar-2"></div>
-								<div class="bar bar-3"></div>
-							</div>
-						</div>
-					</div>
-				</div>
-			</div>
-		</div>
-	</div>
-</header>
-<!-- header-section end -->
-
-<!-- off-canvas-sidebar start -->
-@include('elements.sidebar')
-<!-- off-canvas-sidebar end -->
-
-<!-- off-canvas-menubar start -->
-<div class="off-canvas-menubar">
-	<div class="off-canvas-menubar-body">
-		<div class="off-canvas-head">
-			<div class="off-canvas-logo">
-				<a href="{{ route('index') }}">
-					<img src="{{ asset('assets/img/logo/logo.svg') }}" alt="logo"/>
-				</a>
-			</div>
-			<div class="off-canvas-menubar-close" data-close="menubar">
-				<i class="fa-regular fa-xmark"></i>
-			</div>
-		</div>
-		<div class="off-canvas-menu">
-			<ul>
-				<li><a href="{{ route('about') }}">Home</a></li>
-				<li><a href="{{ route('about') }}">Who we are?</a></li>
-				<li><a href="{{ route('services') }}">Services</a></li>
-				{{-- <li class="has-dropdown">
-					<a href="#">Pages</a>
-					<ul class="sub-menu">
-						<li><a href="{{ route(('servicesDetails')) }}">Services Details</a></li>
-						<li><a href="{{ route('project') }}">Projects</a></li>
-						<li><a href="{{ route(('projectDetails')) }}">Project Details</a></li>
-						<li><a href="{{ route('camping') }}">Camping</a></li>
-						<li><a href="{{ route(('campingDetails')) }}">Camping Details</a></li>
-						<li><a href="{{ route(('campingDonation')) }}">Camping Donation</a></li>
-						<li><a href="{{ route('donations') }}">Donation</a></li>
-						<li><a href="{{ route(('beVolunteer')) }}">Become a Volunteer</a></li>
-						<li><a href="{{ route('volunteer') }}">Volunteers</a></li>
-						<li><a href="{{ route(('volunteerDetails')) }}">Volunteer Details</a></li>
-					</ul>
-				</li>
-				<li class="has-dropdown">
-					<a href="#">Blog</a>
-					<ul class="sub-menu">
-						<li><a href="{{ route(('blogGrid')) }}">Blog Grid</a></li>
-						<li><a href="{{ route(('blogStandard')) }}">Blog Standard</a></li>
-						<li><a href="{{ route(('blogDetails')) }}">Blog Details</a></li>
-					</ul>
-				</li> --}}
-				<li><a href="{{ route('contact') }}">Contact Us</a></li>
-			</ul>
-		</div>
-	</div>
-	<div class="off-canvas-menubar-overlay" data-close="menubar"></div>
-</div>
-<!-- off-canvas-menubar end -->
-
-<main>
-	<!-- breadcrumb-section start -->
-	<section class="breadcrumb-section bg-cream">
-		<div class="container-fluid">
-			<div class="row g-0">
-				<div class="col-xl-6 col-lg-6">
-					<div class="breadcrumb-content" style="background-image: url(assets/img/template/service-head1.png)">
-						<div class="breadcrumb-nav" data-aos="fade-up" data-aos-delay="200" data-aos-duration="1000">
-							<ul>
-								<li>
-									<a href="{{ route('index') }}">Home</a>
-								</li>
-								<li>
-									<a href="#">Service</a>
-								</li>
-							</ul>
-						</div>
-						<div class="breadcrumb-title" data-aos="fade-up" data-aos-delay="400" data-aos-duration="1000">
-							<h2>Our Service</h2>
-						</div>
-						<div class="shape-1"><img alt="shape" src="{{ asset('assets/img/shapes/shape-1.webp') }}"></div>
-					</div>
-				</div>
-				<div class="col-xl-6 col-lg-6 d-none d-lg-block">
-					<div class="breadcrumb-thumb"><img alt="thumb" src="{{ asset('assets/img/template/service-head2.png') }}"></div>
-				</div>
-			</div>
-		</div>
-	</section>
-	<!-- breadcrumb-section end -->
-
-	<!-- services-section start -->
-	<section class="services-section bg-cream p-t-100 p-b-70">
-		<div class="container">
-			<div class="row justify-content-center text-center m-b-50 m-b-xs-40">
-				<div class="col-xl-6">
-					<div class="common-subtitle" data-aos="fade-up" data-aos-delay="600" data-aos-duration="1000">
-						<img alt="icon-1" src="{{ asset('assets/img/icons/icon-2.svg') }}"> <span>What We Do</span>
-					</div>
-					<div class="common-title m-b-0" data-aos="fade-up" data-aos-delay="800" data-aos-duration="1000">
-						<h2>We Offer Services to Transform Climate Commitments</h2>
-					</div>
-				</div>
-			</div>
-		</div>
-		<div class="container">
+	<div class="container">
 			<div class="row" data-aos="fade-up" data-aos-delay="200" data-aos-duration="1000">
-				<div class="col-xl-4 m-b-30">
-					<div class="project-card style-service">
-						<div class="thumb">
-							<a href="{{ route(('servicesDetails')) }}"><img alt="thumb-63" src="{{ asset('assets/img/template/service-1.png') }}"></a>
-							<div class="tag">
-								<p>01</p>
-							</div>
-							<div class="content">
-								<h5>Coastal Assessment</h5>
-								<p>Science-Based risk mapping and data assessment.</p>
-								<div class="join-us">
-									<a class="e-primary-btn has-icon is-hover-white" href="{{ route(('servicesDetails')) }}">Read More <span class="icon-wrap"><span class="icon"><i class="fa-regular fa-arrow-right"></i> <i class="fa-regular fa-arrow-right"></i></span></span></a>
+				@forelse ($services as $service)
+					<div class="col-xl-4 m-b-30">
+						<div class="project-card style-service">
+							<div class="thumb">
+								<a href="{{ route('servicesDetails', $service) }}">
+									<img alt="{{ $service->title }}"
+										src="{{ $service->image ? Storage::url($service->image) : asset('assets/img/template/service-1.png') }}">
+								</a>
+								<div class="tag">
+									<p>{{ str_pad($loop->iteration, 2, '0', STR_PAD_LEFT) }}</p>
+								</div>
+								<div class="content">
+									<h5>{{ $service->title }}</h5>
+									<p>{{ $service->subtitle ?: Str::limit(strip_tags($service->description), 90) }}</p>
+									<div class="join-us">
+										<a class="e-primary-btn has-icon is-hover-white" href="{{ route('servicesDetails', $service) }}">Read More <span class="icon-wrap"><span class="icon"><i class="fa-regular fa-arrow-right"></i> <i class="fa-regular fa-arrow-right"></i></span></span></a>
+									</div>
 								</div>
 							</div>
 						</div>
 					</div>
-				</div>
-				<div class="col-xl-4 m-b-30">
-					<div class="project-card style-service">
-						<div class="thumb">
-							<a href="{{ route(('servicesDetails')) }}"><img alt="thumb-63" src="{{ asset('assets/img/template/service-2.png') }}"></a>
-							<div class="tag">
-								<p>02</p>
-							</div>
-							<div class="content">
-								<h5>CSR Project Management</h5>
-								<p>End-to-end planning, execution, and partnership management.</p>
-								<div class="join-us">
-									<a class="e-primary-btn has-icon is-hover-white" href="{{ route(('servicesDetails')) }}">Read More <span class="icon-wrap"><span class="icon"><i class="fa-regular fa-arrow-right"></i> <i class="fa-regular fa-arrow-right"></i></span></span></a>
-								</div>
-							</div>
-						</div>
+				@empty
+					<div class="col-12 text-center">
+						<p>No services published yet.</p>
 					</div>
-				</div>
-				<div class="col-xl-4 m-b-30">
-					<div class="project-card style-service">
-						<div class="thumb">
-							<a href="{{ route(('servicesDetails')) }}"><img alt="thumb-63" src="{{ asset('assets/img/template/service-3.png') }}"></a>
-							<div class="tag">
-								<p>03 (Soon)</p>
-							</div>
-							<div class="content">
-								<h5>Climate Education</h5>
-								<p>Capacity Building and awareness for communities, youth, and organizations.</p>
-								<div class="join-us">
-									<a class="e-primary-btn has-icon is-hover-white" href="{{ route(('servicesDetails')) }}">Read More <span class="icon-wrap"><span class="icon"><i class="fa-regular fa-arrow-right"></i> <i class="fa-regular fa-arrow-right"></i></span></span></a>
-								</div>
-							</div>
-						</div>
-					</div>
-				</div>
-				<div class="col-xl-4 m-b-30">
-					<div class="project-card style-service">
-						<div class="thumb">
-							<a href="{{ route(('servicesDetails')) }}"><img alt="thumb-63" src="{{ asset('assets/img/template/service-4.png') }}"></a>
-							<div class="tag">
-								<p>04 (Soon)</p>
-							</div>
-							<div class="content">
-								<h5>ESG Reporting</h5>
-								<p>Impact documentation aligned with global standards.</p>
-								<div class="join-us">
-									<a class="e-primary-btn has-icon is-hover-white" href="{{ route(('servicesDetails')) }}">Read More <span class="icon-wrap"><span class="icon"><i class="fa-regular fa-arrow-right"></i> <i class="fa-regular fa-arrow-right"></i></span></span></a>
-								</div>
-							</div>
-						</div>
-					</div>
-				</div>
-				<div class="col-xl-4 m-b-30">
-					<div class="project-card style-service">
-						<div class="thumb">
-							<a href="{{ route(('servicesDetails')) }}"><img alt="thumb-63" src="{{ asset('assets/img/template/service-5.png') }}"></a>
-							<div class="tag">
-								<p>05 (Soon)</p>
-							</div>
-							<div class="content">
-								<h5>Carbon Readiness</h5>
-								<p>Supporting net-zero journey and carbon energy.</p>
-								<div class="join-us">
-									<a class="e-primary-btn has-icon is-hover-white" href="{{ route(('servicesDetails')) }}">Read More <span class="icon-wrap"><span class="icon"><i class="fa-regular fa-arrow-right"></i> <i class="fa-regular fa-arrow-right"></i></span></span></a>
-								</div>
-							</div>
-						</div>
-					</div>
-				</div>
-				<div class="col-xl-4 m-b-30">
-					<div class="project-card style-service">
-						<div class="thumb">
-							<a href="{{ route(('servicesDetails')) }}"><img alt="thumb-63" src="{{ asset('assets/img/template/service-6.png') }}"></a>
-							<div class="tag">
-								<p>06 (Soon)</p>
-							</div>
-							<div class="content">
-								<h5>Blue Carbon Enablement</h5>
-								<p>Mangrove and coastal projects for carbon sequestration.</p>
-								<div class="join-us">
-									<a class="e-primary-btn has-icon is-hover-white" href="{{ route(('servicesDetails')) }}">Read More <span class="icon-wrap"><span class="icon"><i class="fa-regular fa-arrow-right"></i> <i class="fa-regular fa-arrow-right"></i></span></span></a>
-								</div>
-							</div>
-						</div>
-					</div>
-				</div>
+				@endforelse
 			</div>
 		</div>
-		<div class="c-shape-1"><img alt="shape-30" src="{{ asset('assets/img/shapes/shape-30.webp') }}"></div>
-		<div class="c-shape-2"><img alt="shape-31" src="{{ asset('assets/img/shapes/shape-31.webp') }}"></div>
-	</section>
+	<div class="c-shape-1"><img alt="shape-30" src="{{ asset('assets/img/shapes/shape-30.webp') }}"></div>
+	<div class="c-shape-2"><img alt="shape-31" src="{{ asset('assets/img/shapes/shape-31.webp') }}"></div>
+</section>
 	<!-- services-section end -->
 
 	<!-- process-section start -->
@@ -337,7 +66,7 @@
 					<div class="row justify-content-center text-center m-b-50 m-b-xs-40">
 						<div class="col-xl-6">
 							<div class="common-subtitle" data-aos="fade-up" data-aos-delay="200" data-aos-duration="1000">
-								<img alt="icon-1" src="{{ asset('assets/img/icons/icon-2.svg') }}"> <span>Work Process</span>
+								<span>Work Process</span>
 							</div>
 							<div class="common-title m-b-0" data-aos="fade-up" data-aos-delay="400" data-aos-duration="1000">
 								<h2>How To Work With Us</h2>
@@ -451,7 +180,7 @@
 			<div class="row faq">
 				<div class="col-xl-5" data-aos="fade-up" data-aos-delay="200" data-aos-duration="1000">
 					<div class="common-subtitle">
-						<img alt="icon-2" src="{{ asset('assets/img/icons/icon-2.svg') }}"> <span>Question &amp; Answer</span>
+						<span>Question &amp; Answer</span>
 					</div>
 					<div class="common-title text-start">
 						<h2>Frequently Asked Question <span>?</span></h2>
@@ -516,18 +245,5 @@
 			</div>
 		</div>
 	</section>
-	<!-- faq-section end-->
-
-	<!-- contact-info-section start -->
-    @include('elements.infoSection')
-	<!-- contact-info-section end -->
-</main>
-
-<!-- footer-section start -->
-@include('elements.footer')
-<!-- footer-section end -->
-
-@include('elements.script')
-
-</body>
-</html>
+	<!-- faq-section end -->
+@endsection

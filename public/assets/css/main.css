@@ -46,10 +46,10 @@ Version: 1.0
 :root {
   --theme-color: #85BF18;
   --theme-shade-color: #99EF68;
-  --theme-color-2: #5AAF50;
-  --theme-color-3: #0B376A;
+  --theme-color-2: #73C643;
+  --theme-color-3: #1E3F7E;
   --title-color: #15161C;
-  --body-color: #868681;
+  --body-color: #004667;
   --gray-color: #383838;
   --warning-color: #FFB539;
   --success-color: #28a745;
@@ -3261,39 +3261,52 @@ label {
   background-position: center center;
   position: relative;
   z-index: 1;
-  padding-top: 344px;
-  padding-bottom: 244px;
+  min-height: 100vh;
+  min-height: 100svh;
+  display: flex;
+  align-items: center;
+  padding-top: 120px;
+  padding-bottom: 120px;
 }
-@media (min-width: 1400px) and (max-width: 1700px) {
-  .hero-side {
-    padding-top: 230px;
-    padding-bottom: 170px;
-  }
-}
-@media (min-width: 1200px) and (max-width: 1399px) {
-  .hero-side {
-    padding-top: 230px;
-    padding-bottom: 170px;
-  }
-}
-@media (min-width: 992px) and (max-width: 1199px) {
-  .hero-side {
-    padding-top: 260px;
-    padding-bottom: 200px;
-  }
-}
-@media (min-width: 768px) and (max-width: 991px) {
-  .hero-side {
-    padding-top: 260px;
-    padding-bottom: 160px;
-  }
-}
-@media (max-width: 767px) {
-  .hero-side {
-    padding-top: 140px;
-    padding-bottom: 140px;
-  }
-}
+/*.hero-side {*/
+/*  background-size: cover;*/
+/*  background-repeat: no-repeat;*/
+/*  background-position: center center;*/
+/*  position: relative;*/
+/*  z-index: 1;*/
+/*  padding-top: 344px;*/
+/*  padding-bottom: 244px;*/
+/*}*/
+/*@media (min-width: 1400px) and (max-width: 1700px) {*/
+/*  .hero-side {*/
+/*    padding-top: 230px;*/
+/*    padding-bottom: 170px;*/
+/*  }*/
+/*}*/
+/*@media (min-width: 1200px) and (max-width: 1399px) {*/
+/*  .hero-side {*/
+/*    padding-top: 230px;*/
+/*    padding-bottom: 170px;*/
+/*  }*/
+/*}*/
+/*@media (min-width: 992px) and (max-width: 1199px) {*/
+/*  .hero-side {*/
+/*    padding-top: 260px;*/
+/*    padding-bottom: 200px;*/
+/*  }*/
+/*}*/
+/*@media (min-width: 768px) and (max-width: 991px) {*/
+/*  .hero-side {*/
+/*    padding-top: 260px;*/
+/*    padding-bottom: 160px;*/
+/*  }*/
+/*}*/
+/*@media (max-width: 767px) {*/
+/*  .hero-side {*/
+/*    padding-top: 140px;*/
+/*    padding-bottom: 140px;*/
+/*  }*/
+/*}*/
 .hero-side .group-shape-1 {
   position: absolute;
   left: 0;
@@ -7455,7 +7468,7 @@ label {
   }
 }
 .event-card-2 .event-thumb {
-  width: 48%;
+  width: 40%;
   flex: none;
   position: relative;
   z-index: 1;
@@ -10033,7 +10046,8 @@ label {
 }
 .section-top-2 .right p {
   color: var(--light-color);
-  font-size: 18px;
+  /*font-size: 18px;*/
+  font-size: 20px;
   line-height: 30px;
   margin-bottom: 20px;
 }
@@ -11454,6 +11468,7 @@ label {
 }
 .volunteer-detail-card:hover .thumb a img {
   transform: scale(1.1);
+  width: 100%;
 }
 .volunteer-detail-card .thumb a {
   border-radius: 10px;
@@ -11462,6 +11477,7 @@ label {
 }
 .volunteer-detail-card .thumb a img {
   border-radius: 10px;
+  width: 100%;
 }
 .volunteer-detail-card .thumb .social-links {
   margin-top: 10px;
@@ -15442,10 +15458,13 @@ label {
 
 /* 27 Company Achievements Css */
 .company-achievements {
-  width: 100%;
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 20px;
+    width: 100%;
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: 1fr;
+    /*grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));*/
+    /*grid-template-columns: repeat(4, 1fr);*/
+    gap: 20px;
 }
 @media (max-width: 767px) {
   .company-achievements {
@@ -16811,7 +16830,11 @@ label {
   border-radius: 10px;
 }
 .details-content .thumb-wrap img {
-  border-radius: 10px;
+    border-radius: 10px;
+    width: 100%;
+    aspect-ratio: 5 / 3;
+    object-fit: cover;
+    object-position: unset;
 }
 
 .detail-info-wrap {
@@ -17114,7 +17137,7 @@ label {
   background: var(--theme-color-2);
 }
 .donation-card .donation-wrap-2:hover .left .d-bottom .fund p {
-  color: var(--white-color);
+  color: #ffffff;
 }
 .donation-card .donation-wrap-2:hover .left .d-bottom .fund p span {
   color: var(--theme-color-2);
@@ -17138,8 +17161,8 @@ label {
   gap: 10px;
 }
 .donation-card .donation-wrap-2 .left .d-top p {
-  font-weight: 500;
-  font-size: 18px;
+  font-weight: 600;
+  font-size: 20px;
   line-height: 28px;
   color: var(--theme-color-3);
   margin-bottom: 0;
@@ -17177,7 +17200,7 @@ label {
 }
 .donation-card .donation-wrap-2 .left .d-bottom .fund p {
   font-weight: 400;
-  font-size: 15px;
+  font-size: 17px;
   line-height: 100%;
   color: #868681;
   margin-bottom: 0;
@@ -17188,6 +17211,8 @@ label {
 .donation-card .donation-wrap-2 .left .d-bottom .fund p span {
   color: var(--theme-color-3);
   font-weight: 600;
+  font-size: 19px;
+  font-weight: 700;
   -webkit-transition: all 0.3s linear 0s;
   -o-transition: all 0.3s linear 0s;
   transition: all 0.3s linear 0s;
@@ -17368,6 +17393,128 @@ label {
   font-size: 20px;
 }
 
+/* Donation Card in Campaign Donation*/
+.donation-wrap-3 {
+  background: var(--white-color);
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  padding: 30px 40px;
+  border-radius: 34px;
+  transition: all 0.3s linear;
+}
+
+.donation-wrap-3:hover {
+  background: var(--theme-color-3);
+}
+
+/* Donation Title and Percentage */
+.donation-wrap-3 .left {
+  width: 100%;
+}
+
+.donation-wrap-3 .left .d-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+  gap: 10px;
+}
+
+.donation-wrap-3 .left .d-top p {
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 28px;
+  color: var(--theme-color-3);
+  margin-bottom: 0;
+  transition: all 0.3s linear;
+}
+
+.donation-wrap-3:hover .left .d-top p {
+  color: var(--theme-color-2);
+}
+
+/* Progress Bar */
+.donation-wrap-3 .left .progress {
+  margin-bottom: 15px;
+  background: rgba(0, 69, 64, 0.1);
+  height: 8px;
+  border-radius: 100px;
+  transition: all 0.3s linear;
+}
+
+.donation-wrap-3 .left .progress .progress-bar {
+  background: var(--theme-color-3);
+  border-radius: 100px;
+  transition: all 0.3s linear;
+}
+
+.donation-wrap-3:hover .left .progress {
+  background: rgba(255, 225, 117, 0.1);
+}
+
+.donation-wrap-3:hover .left .progress .progress-bar {
+  background: var(--theme-color-2);
+}
+
+/* Raised, Goal, and Donors */
+.donation-wrap-3 .ct-fund-line {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.donation-wrap-3 .ct-fund-line span {
+  font-weight: 400;
+  font-size: 17px;
+  line-height: 1.5;
+  color: #868681;
+  margin-bottom: 0;
+  transition: all 0.3s linear;
+}
+
+.donation-wrap-3 .ct-fund-line span strong {
+  color: var(--theme-color-3);
+  font-size: 19px;
+  font-weight: 700;
+  transition: all 0.3s linear;
+}
+
+.donation-wrap-3:hover .ct-fund-line span {
+  color: #ffffff;
+}
+
+.donation-wrap-3:hover .ct-fund-line span strong {
+  color: var(--theme-color-2);
+}
+
+/* Responsive */
+@media (max-width: 767px) {
+  .donation-wrap-3 {
+    padding: 20px;
+    border-radius: 24px;
+  }
+
+  .donation-wrap-3 .left .d-top p {
+    font-size: 18px;
+    line-height: 26px;
+  }
+
+  .donation-wrap-3 .ct-fund-line {
+    justify-content: flex-start;
+    gap: 8px 16px;
+  }
+
+  .donation-wrap-3 .ct-fund-line span {
+    font-size: 15px;
+  }
+
+  .donation-wrap-3 .ct-fund-line span strong {
+    font-size: 17px;
+  }
+}
 .list-wrapper {
   display: flex;
   align-items: center;
@@ -18226,12 +18373,31 @@ label {
 }
 
 /* 35 Camping Donation Css */
+.ct-bank-number {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    max-width: 100%;
+    min-width: 0;
+}
+
+.ct-bank-number #account-number {
+    overflow-wrap: anywhere;
+    min-width: 0;
+}
+
+.ct-bank-number .ct-copy {
+    flex-shrink: 0;
+}
+
 .choose-currency-2 {
   display: flex;
   gap: 10px;
   align-items: center;
   margin-bottom: 24px;
 }
+
 @media (max-width: 991px) {
   .choose-currency-2 {
     flex-wrap: wrap;

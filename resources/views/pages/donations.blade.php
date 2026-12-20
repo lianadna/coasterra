@@ -110,148 +110,67 @@
 								<div class="recent-course-slider-active" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="600">
 									<div class="swiper">
 										<div class="swiper-wrapper">
-											<div class="swiper-slide">
-												<div class="camping-card-2 widget-style">
-													<div class="thumb">
-														<a href="{{ route(('campingDetails')) }}">
-															<img src="{{ asset('assets/img/thumbs/thumb-4.webp') }}" alt="thumb-2"/>
-														</a>
-														<div class="date">
-															<i class="fa-regular fa-clock"></i>
-															<span>42 Days Left</span>
-														</div>
+									@forelse ($campings as $camping)
+										@php
+											$collected = $camping->collected();
+											$progress = $camping->progress();
+											$daysLeft = $camping->end_date && $camping->end_date->isFuture()
+												? (int) now()->startOfDay()->diffInDays($camping->end_date->startOfDay())
+												: null;
+										@endphp
+										<div class="swiper-slide">
+											<div class="camping-card-2 widget-style">
+												<div class="thumb">
+													<a href="{{ route('campingDetails', $camping) }}">
+														<img src="{{ $camping->image ? Storage::url($camping->image) : asset('assets/img/thumbs/thumb-4.webp') }}"
+															alt="{{ $camping->title }}"/>
+													</a>
+													<div class="date">
+														<i class="fa-regular fa-clock"></i>
+														<span>{{ $camping->statusLabel() }}</span>
 													</div>
-													<div class="content">
-														<div class="donation-wrap">
-															<div class="content-top">
-																<div class="title">
-																	<h3>
-																		<a href="{{ route(('campingDetails')) }}">
-																			Reforestation and Tree Planting Campaign 2025
-																		</a>
-																	</h3>
-																</div>
+												</div>
+												<div class="content">
+													<div class="donation-wrap">
+														<div class="content-top">
+															<div class="title">
+																<h3>
+																	<a href="{{ route('campingDetails', $camping) }}">{{ $camping->title }}</a>
+																</h3>
 															</div>
-															<div class="d-top">
-																<p>Donation Complete</p>
-																<p>72%</p>
-															</div>
-															<div class="progress" role="progressbar" aria-label="Basic example" aria-valuenow="72" aria-valuemin="0" aria-valuemax="100">
-																<div class="progress-bar" style="width: 72%"></div>
-															</div>
-															<div class="fund">
-																<p>Raised: <span>$9,650</span></p>
-																<p>Goal: <span>$16,560</span></p>
-															</div>
-															<div class="d-bottom">
-																<a href="{{ route('donations') }}" class="e-primary-btn has-small has-icon d-btn">
-																	Donate Now
-																	<span class="icon-wrap">
-																		<span class="icon">
-																			<i class="fa-regular fa-arrow-right"></i>
-																			<i class="fa-regular fa-arrow-right"></i>
-																		</span>
+														</div>
+														<div class="d-top">
+															<p>Donation Complete</p>
+															<p>{{ $progress }}%</p>
+														</div>
+														<div class="progress" role="progressbar" aria-label="Donation progress"
+															aria-valuenow="{{ $progress }}" aria-valuemin="0" aria-valuemax="100">
+															<div class="progress-bar" style="width: {{ $progress }}%"></div>
+														</div>
+														<div class="fund">
+															<p>Raised: <span>Rp {{ number_format($collected, 0, ',', '.') }}</span></p>
+															<p>Goal: <span>Rp {{ number_format($camping->target, 0, ',', '.') }}</span></p>
+														</div>
+														<div class="d-bottom">
+															<a href="{{ route('campingDonation', $camping) }}" class="e-primary-btn has-small has-icon d-btn">
+																Donate Now
+																<span class="icon-wrap">
+																	<span class="icon">
+																		<i class="fa-regular fa-arrow-right"></i>
+																		<i class="fa-regular fa-arrow-right"></i>
 																	</span>
-																</a>
-															</div>
+																</span>
+															</a>
 														</div>
 													</div>
 												</div>
 											</div>
-											<div class="swiper-slide">
-												<div class="camping-card-2 widget-style">
-													<div class="thumb">
-														<a href="{{ route(('campingDetails')) }}">
-															<img src="{{ asset('assets/img/thumbs/thumb-3.webp') }}" alt="thumb-2"/>
-														</a>
-														<div class="date">
-															<i class="fa-regular fa-clock"></i>
-															<span>42 Days Left</span>
-														</div>
-													</div>
-													<div class="content">
-														<div class="donation-wrap">
-															<div class="content-top">
-																<div class="title">
-																	<h3>
-																		<a href="{{ route(('campingDetails')) }}">
-																			Sustainable Energy for All: Why Your Donation
-																			Matters
-																		</a>
-																	</h3>
-																</div>
-															</div>
-															<div class="d-top">
-																<p>Donation Complete</p>
-																<p>72%</p>
-															</div>
-															<div class="progress" role="progressbar" aria-label="Basic example" aria-valuenow="72" aria-valuemin="0" aria-valuemax="100">
-																<div class="progress-bar" style="width: 72%"></div>
-															</div>
-															<div class="fund">
-																<p>Raised: <span>$9,650</span></p>
-																<p>Goal: <span>$16,560</span></p>
-															</div>
-															<div class="d-bottom">
-																<a href="{{ route('donations') }}" class="e-primary-btn has-small has-icon d-btn">
-																	Donate Now
-																	<span class="icon-wrap">
-																		<span class="icon"><i class="fa-regular fa-arrow-right"></i><i class="fa-regular fa-arrow-right"></i></span>
-																	</span>
-																</a>
-															</div>
-														</div>
-													</div>
-												</div>
-											</div>
-											<div class="swiper-slide">
-												<div class="camping-card-2 widget-style">
-													<div class="thumb">
-														<a href="{{ route(('campingDetails')) }}">
-															<img src="{{ asset('assets/img/thumbs/thumb-2.webp') }}" alt="thumb-2"/>
-														</a>
-														<div class="date">
-															<i class="fa-regular fa-clock"></i>
-															<span>42 Days Left</span>
-														</div>
-													</div>
-													<div class="content">
-														<div class="donation-wrap">
-															<div class="content-top">
-																<div class="title">
-																	<h3>
-																		<a href="{{ route(('campingDetails')) }}">
-																			Protecting Endangered Species and Their Habitats
-																		</a>
-																	</h3>
-																</div>
-															</div>
-															<div class="d-top">
-																<p>Donation Complete</p>
-																<p>72%</p>
-															</div>
-															<div class="progress" role="progressbar" aria-label="Basic example" aria-valuenow="72" aria-valuemin="0" aria-valuemax="100">
-																<div class="progress-bar" style="width: 72%"></div>
-															</div>
-															<div class="fund">
-																<p>Raised: <span>$9,650</span></p>
-																<p>Goal: <span>$16,560</span></p>
-															</div>
-															<div class="d-bottom">
-																<a href="{{ route('donations') }}" class="e-primary-btn has-small has-icon d-btn">
-																	Donate Now
-																	<span class="icon-wrap">
-																		<span class="icon">
-																			<i class="fa-regular fa-arrow-right"></i>
-																			<i class="fa-regular fa-arrow-right"></i>
-																		</span>
-																	</span>
-																</a>
-															</div>
-														</div>
-													</div>
-												</div>
-											</div>
+										</div>
+									@empty
+										<div class="swiper-slide">
+											<p>No campaigns running yet.</p>
+										</div>
+									@endforelse
 										</div>
 									</div>
 									<div class="recent-course-pagination-wrap">
